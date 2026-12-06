@@ -1,0 +1,13 @@
+{
+  "scope": "Local approximate billowy source; no Houdini or author cache equivalence.",
+  "scene": "enst_large_puff_scene_v2.py",
+  "upstream_adapted_portions": "Simulation loop from bundled reference/scene/smoke_gun.py; Copyright(c)2019 Byungsoo Kim; MIT full notice alongside.",
+  "upstream_revision": "b07735e8c51fb92918969143cdf94f86ae374626",
+  "local_initial_fields_and_timestep_policy": true,
+  "files": {
+    "enst_large_puff_scene_v2.py": "52659dc87eaeff7cee9dce26ec122411398a736f8b7019fc4b24dbed30226aee",
+    "enst_puff_source_LICENSE.MIT.txt": "2a46f3855c30569fa5fed16c5271faaf8c74c0ce693f61473d865a8d015fbdfe",
+    "enst_puff_initial_fields_v1.py": "8c4505387a206bc97227bcca427ff4856ee37065226be3a9003738bbbf321688",
+    "enst_large_puff_fields_v1.py": "aa62d8c8c850899d4fb22d671f0757a71f8ae464389dfaea5c32668852334ab5"
+  }
+}

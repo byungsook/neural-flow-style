@@ -1,0 +1,11 @@
+{
+  "neutral": {},
+  "wave": {
+    "environment": 0.025,
+    "floor": {"color0": [0.025, 0.045, 0.075], "color1": [0.05, 0.08, 0.12]},
+    "lights": [
+      {"size": [1.2, 0.8], "radiance": 12.0},
+      {"size": [0.8, 0.8], "radiance": 6.0}
+    ]
+  }
+}

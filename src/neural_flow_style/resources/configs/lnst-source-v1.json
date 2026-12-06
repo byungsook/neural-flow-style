@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_repository": "https://github.com/byungsook/neural-flow-style",
+  "source_revision": "7c7ac504474621685577ea43b8b805f22809ef3a",
+  "source_files_sha256": {
+    "LICENSE": "ffd36a6f022fc77efeaa3d45cacd8c047385e5b2e596c495bddb13eae9b0e7fd",
+    "transform.py": "42653008082574c478af6a92648aba87e12728d1b5bf6264649476656d750753",
+    "config.py": "13b1289a098b550935f56ea0fdd1c72b16976f3b4a776f72cdd21fe6cafb72f6",
+    "styler_2p.py": "9b0f76f0919da854c22258b28c4fc8af2f09510eee0b8272f62358aeb1c99b57",
+    "styler_3p.py": "6c4ace2be628e31e6e9091ec6f24470f42dccc5e9dd9fbe7389c8895ae7da175",
+    "styler_base.py": "5536556ecbf4dd359299da2e93b976e4831aeabfcafbfb8ce056bdffe1e65ce6",
+    "test_smokegun.py": "e78dabcac59f87d0ed99a57b6d8f356eb2e52335084fbc0924e763a7ebee1785",
+    "test_chocolate.py": "93fc391beae23a89d1fada916f465fa62bdbaa4c542c1d68861bbfe798657788",
+    "test_dambreak2d.py": "60dc03db89285068aea2cd43142bb16138682915cf28dc8657958f851ceb027e",
+    "vgg.py": "ce1d1ac28175cb815420265e8553d3cea9c8889ece5a02c179fc93f1d37589c8",
+    "test_smokegun_resim.py": "74f1d2f9f5c98d164bf7804fef80289c15e463c9c298366be4aaecce41435cd1",
+    "scene/chocolate.py": "12cacad12172fd1b675c257aa77f894cb82e8c3117e855d8cf6cdb0142466ea3",
+    "scene/dambreak2d.py": "2d0a8be7f02fbbcd748f1451e33df13f056324b0b8cf228a3723d5a1c8101513"
+  },
+  "license_files_sha256": {
+    "lnst-MIT.txt": "ffd36a6f022fc77efeaa3d45cacd8c047385e5b2e596c495bddb13eae9b0e7fd",
+    "differentiable-point-clouds-MIT.txt": "ade74cb4a1c1e283a54cc3a2f0809e54c4b059a45208d8c8fdf128b5978a91e0",
+    "partio-BSD.txt": "a3b99d3a6a6d113a6049eec1c82c0846e2579355a80929dba43bffebc263f3ee"
+  },
+  "adaptations": [
+    "PyTorch implementation; channels-first tensors",
+    "Explicit isotropic-cell validation and CPU/CUDA out-of-grid contribution discard",
+    "Stable sparse particle IDs instead of row-index identity",
+    "LNST RGB mean for Inception and official TF-Slim VGG19 convolution weights with average pooling",
+    "Per-frame Adam attributes, ID-aligned temporal smoothing/interpolation and births/deaths",
+    "SPlisHSPlasH 2.16 material/DFSPH schema and explicit newborn rest-density labels",
+    "Native Eulerian smoke resimulation without historical d_low down/up filter equivalence",
+    "Partio classic BGEO v5 reader; missing IDs require an explicit append-only row contract",
+    "Fixed-bin histogram CDF targets are detached; bin-boundary derivatives are not claimed"
+  ],
+  "original_tensorflow_runtime_executed": false,
+  "partio_format_reference": "https://github.com/wdas/partio/blob/main/src/lib/io/BGEO.cpp"
+}

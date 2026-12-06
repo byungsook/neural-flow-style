@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "lnst-chocolate-volume-v1",
+  "volume": {"extinction_scale": 12.5, "albedo": 0.9},
+  "floor_height_fraction": 0.0,
+  "show_simulation_obstacle": true,
+  "obstacle_rgb": [0.32, 0.36, 0.4],
+  "camera": {"offset": [0.0, 0.4, 2.7], "target_fraction": [0.5, 0.5, 0.5], "fov": 32.0},
+  "max_depth": 12,
+  "environment": 0.01,
+  "exposure_ev": 0.0,
+  "base_color_rgb": [0.28, 0.095, 0.035],
+  "lights": [
+    {"offset": [-1.0, 1.0, 1.5], "size": [0.4, 0.8], "radiance": 8.0},
+    {"offset": [1.0, 2.5, -1.0], "size": [0.5, 0.8], "radiance": 3.0}
+  ],
+  "scope": "Final-only translucent participating-medium display of exact archived densities; known surface camera and simulation context, dedicated volume lighting; no liquid meshing, filtering or gradient qualification"
+}

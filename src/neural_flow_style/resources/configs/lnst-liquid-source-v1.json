@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "liquid": {
+      "box_min_xyz": [0.27, 0.16, 0.32],
+      "box_max_xyz": [0.49, 0.63, 0.68],
+      "color_rgb": [0.28, 0.095, 0.035],
+      "description": "Authored small-column 3D FLIP liquid experiment"
+    },
+    "dambreak3d": {
+      "box_min_xyz": [0.1, 0.06, 0.08],
+      "box_max_xyz": [0.46, 0.82, 0.92],
+      "color_rgb": [0.02, 0.16, 0.34],
+      "description": "Authored tall-column 3D FLIP dam break with blue initial liquid"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "passed": true,
+  "file": "wave-reference.png",
+  "sha256": "5aecd4e77c58c24d4109d911c9e163fe385d0cde0b4bc80bf391bb2e4d68f8c8",
+  "bytes": 153271,
+  "size": [
+    320,
+    215
+  ],
+  "source_sha256": "b76ccf0710b8e4b32e778a45e5398a0cf4777994523116f994a0430f4ee6a841",
+  "source_object_id": 45434,
+  "artist": "Katsushika Hokusai",
+  "source_url": "https://www.metmuseum.org/art/collection/search/45434",
+  "source_image_url": "https://images.metmuseum.org/CRDImages/as/original/DP130155.jpg",
+  "source_public_domain": true,
+  "source_metadata_sha256": "5ff871ea6748e17ac321cf77ad642bdbd42ab7f1acf8ce5eb3f257639b7b75b1",
+  "resize": "Pillow Lanczos, preserve aspect, contain 320x240",
+  "same_reference_for": [
+    "dambreak2d",
+    "dambreak3d-foam"
+  ],
+  "pixel_readback_passed": true
+}

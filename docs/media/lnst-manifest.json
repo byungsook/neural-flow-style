@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "numerical_source_revision": "94be1a9",
+  "style_target": {
+    "name": "blue_strokes",
+    "filename": "blue_strokes.jpg",
+    "sha256": "4f19cf514fef7e2dce5d357b9a65414de12c03ed4c219fe4a41d653d3b9b509a",
+    "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/blue_strokes.jpg",
+    "kind": "historical-image",
+    "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+  },
+  "assets": {
+    "lnst-liquid-controls.png": {
+      "sha256": "125cf7b9fc01f74cd3aa7cd10a0c367e5fa676071bbc1d28a9785033331475f6",
+      "bytes": 89060
+    },
+    "lnst-liquid-materials.png": {
+      "sha256": "a94c2f17f3a506b9a3220094b3bc5658bc5b89bf755476fa3eb60b81eb95d8e6",
+      "bytes": 67493
+    },
+    "lnst-liquid-sequence.gif": {
+      "sha256": "fe71827a06466dfada629b3dda5076c47c4cfd827b923f133661b13273e3738e",
+      "bytes": 1262217
+    }
+  },
+  "runs": {
+    "lnst-liquid-source-v2": {
+      "report_sha256": "fd5272d114ac0c736410a579ca82ea6b68140acebeeae0cb15bec3e7bfed7a9a"
+    },
+    "original-target-inception-checks-v3": {
+      "report_sha256": "5fa3451c450422181b33b6d8778f3b16cf47fb999c509aada7189dfa6eea24d8"
+    },
+    "original-target-mitsuba-checks-v3": {
+      "report_sha256": "d0f27f36cbd59c8122dc1a9538c9af9877cafabcab8862a5f5e17d0870c5f5cb"
+    },
+    "original-target-liquid-studio-position": {
+      "report_sha256": "a20039adadfb776bc639acecd7219fb07bd7c5f7c65027a5bae8f7e683ae039a"
+    },
+    "original-target-liquid-studio-color-sequence": {
+      "report_sha256": "bf9bb752eb0840479f55ea76160d0503ce5ddb3ceee6f08c6fa3a6016a4e27f7"
+    },
+    "original-target-liquid-studio-fine": {
+      "report_sha256": "2d0449df4735d7d5e2f7fb08ae4cff47e9a2d63a8722eac8e44948795167052c"
+    }
+  },
+  "simulation": {
+    "resolution": 32,
+    "frames": 48,
+    "particles": 10080,
+    "method": "authored Mantaflow FLIP, fixed IDs, no resampling"
+  },
+  "model_manifest_sha256": "9a793442ef73908c5424389d83cbf74bce45cfacab9571134f2e3669ce859be2",
+  "cache_manifest_sha256": "5124778ed1a73af1a57148f51fb032e7742a13f5d1326854829d2e4da8c078e7",
+  "numeric_sources": {
+    "particles/reconstruction.py": "bbb1ef3d13a102cb6aaae0db272c4c70cb3fcfb03fc51f830be8f389e77e2947",
+    "particles/cache.py": "3cb274e4f7483751ea07343c1e0ee32e1a631e8f378668bc2547e7ecc999442a",
+    "features/lnst.py": "30c96872286b78b4e934f4e17dd4d98e0d9eaeef2936aef3a8813b911c09e68d",
+    "features/inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+    "optimization/lnst.py": "a51bb9b9ce6035b30c022338d4c0dbec1c7c09f22ea4af6bddaaa938bf257df5",
+    "workflows/lnst.py": "e863f3f5bbf801358e4032b6646ab732c57eae10774dea77ab30336a258e20bc",
+    "rendering/torch_volume.py": "202a1273e8106c0ba9fa23add55c65191397a639db78f7f99c1c356720fddfc2",
+    "scenes/particles.py": "59f820aaef773020cc2255c65dc0ad83ac9b6acb4b80a0318b7b467fc258bcd6",
+    "scenes/styles.py": "ff74357b7c960f3111fa546403cb3c839ababb8a2e4865c26bc4db5bf81c624c",
+    "validation/lnst.py": "8c8cb557810fd94cee8036d902a7c27a95208954fdc5c5a04a7f54b600e59089",
+    "particles/surface.py": "42e71bfd29f72b6f3de130401ca23affd00c1159626612386b194872b97c33e6",
+    "rendering/liquid.py": "30f211b19c98d9c14b82f30a07f2356f59c1ab85ae98a803cb9afee83ea12b6b",
+    "simulation/liquid.py": "1fed7c2ad8483a8c19263f42ae25512a8a29797e75e392b85521e36e14ab0d1c",
+    "scenes/liquid_manta.py": "798859ca8bb37f0e9969fcb2eaa0b1c70fc2884088730135a361c376ea01e029",
+    "validation/liquid.py": "b8f15c3ce4fbb906477541b0db272e3b78935f08a360b43f4ae805a9b4b78768",
+    "presentation/liquid.py": "e6b516369aa4994a213e35a9aaeab5312569cd586208e6fb8269d9a9c482bb03",
+    "features/vgg.py": "3c193f05f9ed225896eca789875b8e913db179f12160e0e0705c9e76fd083967",
+    "features/vgg_constants.py": "82d3101ead3202633525f55c0fbbad2ad88e14af55dc63c1f329520619eafa82",
+    "particles/attributes.py": "4f111ba9278e8e675c088948afdffb88973ffb1d15a07d2a9b672fe71b1f5277",
+    "particles/sampling.py": "321473e75ad27715da3190c803748f5f3e07525ef337d60b20a36fb7942256a1",
+    "simulation/resimulation.py": "124af6578a7addcb622c9383fa4d8c3ed238f49875f51e545dff5b8c6135edf8",
+    "optimization/lnst_helpers.py": "55b43a1276351c87aa8a4e185482816930df3f6f5fc1efb412555d8a6f3e3a78",
+    "optimization/checkpoint.py": "f4306831887881e184b5186ee8758b74cb02ad4fc58c5ef1bf63d1fe3e20ee6c",
+    "transport/primitives.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+    "recipes/lnst.py": "ab0c392624a7ac8f7540602451d31d634649a6c5e3fd9b65956cc24068330cec",
+    "particles/partio.py": "c1ac4aeb97ae250b3814b765ab06fc1e09818e67fe6ec4e3083ddfed52f7aeae",
+    "environment/styles.py": "38fc11216116c1f939e5de7b225bfee018f907ceb47d2e5157a2f22f66815cb4",
+    "features/resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+    "lnst-source-v1.json": "6b862dc5da2a1be386e78ec397e72164d5265f85f2b70d09585b8850dd8e661e",
+    "lnst-liquid-scene-v1.json": "48b32066254ec054c103ae269fe0d725fa406da92e34a5f93d4f3e53850a3b87"
+  },
+  "renderer": {
+    "version": "3.9.0",
+    "drjit": "1.4.0",
+    "variant": "cuda_ad_rgb",
+    "scene_template_sha256": "48b32066254ec054c103ae269fe0d725fa406da92e34a5f93d4f3e53850a3b87",
+    "position": {
+      "film": [
+        512,
+        512
+      ],
+      "spp": 4096,
+      "integrator": "path"
+    },
+    "water": {
+      "film": [
+        512,
+        512
+      ],
+      "spp": 4096,
+      "integrator": "volpath",
+      "scope": "final material variant, not water optimization"
+    },
+    "color_sequence": {
+      "film": [
+        256,
+        256
+      ],
+      "spp": 2048,
+      "integrator": "path",
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    }
+  },
+  "display": {
+    "exposure_ev": 0,
+    "transfer": "fixed sRGB",
+    "resize": "Lanczos for stills",
+    "gif": {
+      "frames": 48,
+      "milliseconds": 120,
+      "palette": "shared 256 colors, no dithering",
+      "readback_passed": true
+    }
+  },
+  "render_report_sha256": {
+    "original-target-liquid-studio-position-render": "bb148ea5667b9a45ee7a0bae90d5d3528e8b090fe0c9517e4ce76873acccd825",
+    "original-target-liquid-studio-color-sequence-render": "1783463257db945ef7cfbafc4cbefe48a990aaea8a12228bdb96a0c6c954a183",
+    "original-target-liquid-studio-water-render": "8093b188024ed909fbc1ed959d8289476916e6f0ea27feb8928839244ac86164"
+  },
+  "scope": "New LNST 3D liquid adaptation using the original brush-stroke target, all 48 actual FLIP frames and a full-container camera; original-runtime equivalence and water gradients are unverified"
+}

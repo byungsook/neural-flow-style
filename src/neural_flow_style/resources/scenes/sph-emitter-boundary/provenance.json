@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/InteractiveComputerGraphics/SPlisHSPlasH",
+  "tag": "2.16.1",
+  "license": "MIT",
+  "assets": {
+    "EmitterBox.obj": {
+      "upstream_path": "data/emitter_boundary/EmitterBox.obj",
+      "sha256": "914fc16c811c572cb7a941004f05fe13d226effc42eb8e9ea542c842a319bd5f"
+    },
+    "EmitterCylinder.obj": {
+      "upstream_path": "data/emitter_boundary/EmitterCylinder.obj",
+      "sha256": "8a038110ac55ca3eef479765c87e067411494a504a38058e38f263a6dc15f377"
+    }
+  }
+}

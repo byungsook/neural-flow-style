@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "name": "enst-smoke-perspective-v1",
+  "reference": {
+    "title": "Efficient Neural Style Transfer for Volumetric Simulations",
+    "year": 2022,
+    "figure": 1,
+    "url": "https://studios.disneyresearch.com/2022/11/30/efficient-neural-style-transfer-for-volumetric-simulations/",
+    "scope": "ENST perspective camera with the accepted smoke-front world extent, lighting, medium, exposure and closest-plane margin; final scattering renderer adaptation"
+  },
+  "extent_xyz": [
+    1.0,
+    1.5,
+    1.0
+  ],
+  "camera": {
+    "projection": "perspective",
+    "origin": [
+      0.5,
+      0.75,
+      3.25
+    ],
+    "target": [
+      0.5,
+      0.75,
+      0.5
+    ],
+    "up": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "fov_x": 27.952621332053763
+  },
+  "medium": {
+    "extinction_scale": 7.0,
+    "albedo": 0.94,
+    "hg": 0.25
+  },
+  "environment_rgb": [
+    0.004,
+    0.004,
+    0.006
+  ],
+  "backdrop": {
+    "floor_y": -0.1,
+    "half_width": 6.0,
+    "front_z": 8.0,
+    "bend_z": -1.2,
+    "radius": 1.5,
+    "wall_height": 6.0,
+    "segments": 64,
+    "reflectance_rgb": [
+      0.14,
+      0.12,
+      0.18
+    ],
+    "roughness": 0.7
+  },
+  "lights": [
+    {
+      "name": "cyan_key",
+      "origin": [
+        -0.6,
+        0.45,
+        1.3
+      ],
+      "target": [
+        0.4,
+        0.6,
+        0.5
+      ],
+      "half_size": [
+        0.4,
+        0.7
+      ],
+      "radiance_rgb": [
+        1.0,
+        11.0,
+        24.0
+      ]
+    },
+    {
+      "name": "rose_rim",
+      "origin": [
+        1.8,
+        1.6,
+        -0.1
+      ],
+      "target": [
+        0.6,
+        0.7,
+        0.5
+      ],
+      "half_size": [
+        0.6,
+        0.85
+      ],
+      "radiance_rgb": [
+        10.0,
+        2.6,
+        5.5
+      ]
+    },
+    {
+      "name": "soft_fill",
+      "origin": [
+        0.5,
+        2.3,
+        2.5
+      ],
+      "target": [
+        0.5,
+        0.6,
+        0.5
+      ],
+      "half_size": [
+        1.0,
+        0.6
+      ],
+      "radiance_rgb": [
+        1.6,
+        1.6,
+        1.9
+      ]
+    }
+  ],
+  "integrator": {
+    "type": "volpath",
+    "max_depth": 64,
+    "rr_depth": 5
+  },
+  "exposure_ev": -0.3,
+  "seed": 154000000,
+  "presets": {
+    "preview": {
+      "width": 256,
+      "height": 384,
+      "spp": 256,
+      "batch_spp": 16
+    },
+    "production": {
+      "width": 640,
+      "height": 960,
+      "spp": 2048,
+      "batch_spp": 16
+    },
+    "highres": {
+      "width": 1280,
+      "height": 1920,
+      "spp": 4096,
+      "batch_spp": 4
+    }
+  }
+}

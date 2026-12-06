@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "renderer": "Mitsuba 3.9.0 / DrJit 1.4.0 (cuda_ad_rgb, ordinary volpath)",
+  "device": "NVIDIA L40 (48 GiB)",
+  "assets": [
+    {
+      "path": "docs/media/vnca-gallery/vnca-starry-hires128.png",
+      "method": "VNCA (independent unofficial reproduction of Wang et al., BMVC 2025 / arXiv:2502.09631)",
+      "resolution_px": [2030, 1468],
+      "render_settings": "640x960 / 256 spp per panel, neutral orbit-matched studio lights, heterogeneous density.vol + albedo.vol",
+      "volumes": "Native 128x192x128 smoke orbit & unseen frames 37-55 (162 ms/frame) + zero-shot 200x300x200 Bunny smoke frame 60 (3.99 s)",
+      "bytes": 1228172,
+      "sha256": "543e3f509b443fbe62e001c062efba9cdbf9046f36790b0df85c88b4db810d42"
+    },
+    {
+      "path": "docs/media/enst-gallery/omniview-vnst-comparison.png",
+      "method": "Omniview VNST (8-camera ring preset on ENST direct optimization, Tollec & Navarro, SIGGRAPH 2024 Talks)",
+      "resolution_px": [1660, 1148],
+      "render_settings": "384x576 / 128 spp per panel, smoke-front-volume-v1 orbit-matched studio lights, yaw 0/+45/+90/+180 deg",
+      "volumes": "128x192x128 frame 45: Source vs Single-Camera VNST (19.8 s) vs 8-Camera Omniview VNST (214.6 s)",
+      "bytes": 1215155,
+      "sha256": "ffe927c9a030a6a5c250561295b7abd570ed9c3e9206312d9d3af26d4ee8e3f5"
+    }
+  ]
+}

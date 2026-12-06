@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "camera": {
+    "offset": [
+      2.55,
+      1.8,
+      3.15
+    ],
+    "target_fraction": [
+      0.5,
+      0.33,
+      0.5
+    ],
+    "fov": 32.0
+  },
+  "max_depth": 12,
+  "environment": 0.22,
+  "exposure_ev": 0.0,
+  "glossy": {
+    "roughness": 0.19
+  },
+  "water": {
+    "roughness": 0.025,
+    "absorption": [
+      1.2,
+      0.3,
+      0.08
+    ]
+  },
+  "lights": [
+    {
+      "offset": [
+        -0.7,
+        3.0,
+        0.6
+      ],
+      "size": [
+        0.8,
+        0.4
+      ],
+      "radiance": 8.0
+    },
+    {
+      "offset": [
+        1.0,
+        2.5,
+        -1.0
+      ],
+      "size": [
+        0.5,
+        0.8
+      ],
+      "radiance": 5.0
+    }
+  ]
+}

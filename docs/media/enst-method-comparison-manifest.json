@@ -1,0 +1,365 @@
+{
+  "passed": true,
+  "complete": true,
+  "frame": 70,
+  "scene": {
+    "schema_version": 1,
+    "name": "smoke-front-volume-v1",
+    "reference": {
+      "title": "Efficient Neural Style Transfer for Volumetric Simulations",
+      "year": 2022,
+      "figure": 1,
+      "url": "https://studios.disneyresearch.com/2022/11/30/efficient-neural-style-transfer-for-volumetric-simulations/",
+      "scope": "Shared TNST/LNST final rendering: front orthographic at the original 2:3 smoke aspect with a fixed margin; lighting adaptation only, distinct from the Torch absorption objectives"
+    },
+    "extent_xyz": [
+      1.0,
+      1.5,
+      1.0
+    ],
+    "camera": {
+      "projection": "orthographic",
+      "origin": [
+        0.5,
+        0.75,
+        3.25
+      ],
+      "target": [
+        0.5,
+        0.75,
+        0.5
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "half_width": 0.56
+    },
+    "medium": {
+      "extinction_scale": 7.0,
+      "albedo": 0.94,
+      "hg": 0.25
+    },
+    "environment_rgb": [
+      0.004,
+      0.004,
+      0.006
+    ],
+    "backdrop": {
+      "floor_y": -0.1,
+      "half_width": 6.0,
+      "front_z": 8.0,
+      "bend_z": -1.2,
+      "radius": 1.5,
+      "wall_height": 6.0,
+      "segments": 64,
+      "reflectance_rgb": [
+        0.14,
+        0.12,
+        0.18
+      ],
+      "roughness": 0.7
+    },
+    "lights": [
+      {
+        "name": "cyan_key",
+        "origin": [
+          -0.6,
+          0.45,
+          1.3
+        ],
+        "target": [
+          0.4,
+          0.6,
+          0.5
+        ],
+        "half_size": [
+          0.4,
+          0.7
+        ],
+        "radiance_rgb": [
+          1.0,
+          11.0,
+          24.0
+        ]
+      },
+      {
+        "name": "rose_rim",
+        "origin": [
+          1.8,
+          1.6,
+          -0.1
+        ],
+        "target": [
+          0.6,
+          0.7,
+          0.5
+        ],
+        "half_size": [
+          0.6,
+          0.85
+        ],
+        "radiance_rgb": [
+          10.0,
+          2.6,
+          5.5
+        ]
+      },
+      {
+        "name": "soft_fill",
+        "origin": [
+          0.5,
+          2.3,
+          2.5
+        ],
+        "target": [
+          0.5,
+          0.6,
+          0.5
+        ],
+        "half_size": [
+          1.0,
+          0.6
+        ],
+        "radiance_rgb": [
+          1.6,
+          1.6,
+          1.9
+        ]
+      }
+    ],
+    "integrator": {
+      "type": "volpath",
+      "max_depth": 64,
+      "rr_depth": 5
+    },
+    "exposure_ev": -0.3,
+    "seed": 154000000,
+    "presets": {
+      "preview": {
+        "width": 256,
+        "height": 384,
+        "spp": 256,
+        "batch_spp": 16
+      },
+      "production": {
+        "width": 640,
+        "height": 960,
+        "spp": 2048,
+        "batch_spp": 128
+      },
+      "highres": {
+        "width": 1280,
+        "height": 1920,
+        "spp": 4096,
+        "batch_spp": 4
+      }
+    }
+  },
+  "quality": {
+    "width": 640,
+    "height": 960,
+    "spp": 2048,
+    "batch_spp": 128
+  },
+  "density_majorant": 3.0,
+  "renderer": "Mitsuba ordinary volpath",
+  "variant": "cuda_ad_rgb",
+  "versions": {
+    "mitsuba": "3.9.0",
+    "drjit": "1.4.0"
+  },
+  "hide_emitters": true,
+  "denoising": false,
+  "display": "Fixed scene exposure then sRGB; no per-frame or per-field normalization",
+  "panels": [
+    {
+      "label": "source-grid",
+      "title": "Grid source",
+      "column": 0,
+      "row": 0,
+      "density_sha256": "4c5f84a84afff710680e1ba656f864de4b97061e6ffe210319f71d270969ad3a",
+      "exr": "070-source-grid.exr",
+      "exr_sha256": "8bce437a759f6cedaf7d848e92d9f8d188f210f634ce34db8395af7f08c27194",
+      "png": "070-source-grid.png",
+      "png_sha256": "5ceb69d16b8d7b8bca915c8561934c1625a901e1db4eb47642d3c2fdfb1e0f7e",
+      "linear_mean": 0.10554170608520508,
+      "sample_half_rms": 0.016563669464932727
+    },
+    {
+      "label": "tnst",
+      "title": "TNST: original Fire recipe",
+      "column": 1,
+      "row": 0,
+      "density_sha256": "ae71b326a8811431f54ba3efa207cc5805ca9b9c0eb03e0dec750de421fccd10",
+      "exr": "070-tnst.exr",
+      "exr_sha256": "58bcbb18d5bbc1e44c2a7dbb8d7851eea3d135b471d7aae1f79fa9706fce3ca2",
+      "png": "070-tnst.png",
+      "png_sha256": "76b21b1d5c5bf16cbe54284a72f671e2dd10f69dc33e56be993eb840f82c7fbe",
+      "linear_mean": 0.09349165111780167,
+      "sample_half_rms": 0.015311085674759075
+    },
+    {
+      "label": "lnst",
+      "title": "LNST: original Fire recipe",
+      "column": 2,
+      "row": 0,
+      "density_sha256": "550f1bb1f17fd9f96dbe8a32e7c731a0e09215c7f9309ac84724b0545c5a8af2",
+      "exr": "070-lnst.exr",
+      "exr_sha256": "d27a5e20ba35783f4917c9989dbf830944cf06906f3424789fd114ccdcd06161",
+      "png": "070-lnst.png",
+      "png_sha256": "c435216dca17a6553f88571a50d65ca9fabc37fe65a2a4d044ed992558a6bd1e",
+      "linear_mean": 0.10322735458612442,
+      "sample_half_rms": 0.016575180904676506
+    },
+    {
+      "label": "source-particles",
+      "title": "Particle source reconstruction",
+      "column": 0,
+      "row": 1,
+      "density_sha256": "0707fc89164b49325ace6a1c4d247e3ae90c7cc6d1eecea2c51bb918c8f741b7",
+      "exr": "070-source-particles.exr",
+      "exr_sha256": "2a74e3c0a6f876736c31b2f8cd16ca5406023dfc4b122979a0f3722006b04457",
+      "png": "070-source-particles.png",
+      "png_sha256": "c3c8b170eca07c4dc490753b46e5056894ee3d870784e049fd7ee5546bf25c85",
+      "linear_mean": 0.10631050914525986,
+      "sample_half_rms": 0.016682556287899143
+    },
+    {
+      "label": "enst-before",
+      "title": "ENST direct: before tuning",
+      "column": 1,
+      "row": 1,
+      "density_sha256": "d546d2dbf6cf55d059c5cdf560170ed54746171a98224e0069cacc6ac4c2220f",
+      "exr": "070-enst-before.exr",
+      "exr_sha256": "20344b3b9444536defed6085128e101649bb354379d49d784a3f9bd3d7553634",
+      "png": "070-enst-before.png",
+      "png_sha256": "be2a9f5ccbe619ed3f39dbc3259656da215f09f159508dd97faf0a1638f1ed2e",
+      "linear_mean": 0.08924753963947296,
+      "sample_half_rms": 0.014830602518631424
+    },
+    {
+      "label": "enst-after",
+      "title": "ENST direct: larger features, lower bound",
+      "column": 2,
+      "row": 1,
+      "density_sha256": "7ebeccff677e5257047f45382545347f99de5b38c0035edfa88bf84955eb44bd",
+      "exr": "070-enst-after.exr",
+      "exr_sha256": "10da19393315725b5353006534a1932670b8cddbe4f0651d5610fd6d3b3ce3d2",
+      "png": "070-enst-after.png",
+      "png_sha256": "bb3074105c87ec342112c3a86dc353da9514c5db4b0032458e0aad04d83a4e97",
+      "linear_mean": 0.10143948346376419,
+      "sample_half_rms": 0.016174149962032272
+    }
+  ],
+  "style_sha256": "650e27b5cc84ed87b7b946d22fe1cb49ce021b510dff4ccf994f7af13f5fca29",
+  "optimization_settings": {
+    "enst-before": {
+      "updates": 60,
+      "configuration": {
+        "mode": "displacement",
+        "frames": [
+          70
+        ],
+        "octaves_zyx": [
+          [
+            50,
+            75,
+            50
+          ],
+          [
+            100,
+            150,
+            100
+          ],
+          [
+            200,
+            300,
+            200
+          ]
+        ],
+        "iterations": 20,
+        "alpha": 0.0,
+        "learning_rate": 2.0,
+        "maximum_cells_native": 16.0,
+        "minimum_scale": 0.0,
+        "maximum_scale": 2.0,
+        "layers": [
+          "conv1_1",
+          "conv2_1",
+          "conv3_1",
+          "conv4_1",
+          "conv5_1"
+        ],
+        "style_size": 256,
+        "style_grayscale": false,
+        "octave_optimizer": "Persistent per-frame Adam within octave; reset moments on grid transfer",
+        "state_codec": "Lossless float32 byte planes and zlib; final nodes omit no-longer-needed Adam state",
+        "native_state": "ram",
+        "proxy_execution": "CPU ray accumulation/CDF; control transport and VGG on selected device",
+        "motion": "Imported normalized interval converted to native cells; reverse uses negated forward interval"
+      },
+      "identity_sha256": "5e1c085ecc3831830e2219dce9fe3f4175562afd8c17d360370104170e494d3b",
+      "execution_sha256": "633dc4494be57cf489791c19ccddd784b5cfade12d3593c5e9ab2c27194a17d2"
+    },
+    "enst-after": {
+      "updates": 60,
+      "configuration": {
+        "mode": "displacement",
+        "frames": [
+          70
+        ],
+        "octaves_zyx": [
+          [
+            50,
+            75,
+            50
+          ],
+          [
+            100,
+            150,
+            100
+          ],
+          [
+            200,
+            300,
+            200
+          ]
+        ],
+        "iterations": 20,
+        "alpha": 0.0,
+        "learning_rate": 2.0,
+        "maximum_cells_native": 4.0,
+        "minimum_scale": 0.0,
+        "maximum_scale": 2.0,
+        "layers": [
+          "conv1_1",
+          "conv2_1",
+          "conv3_1",
+          "conv4_1",
+          "conv5_1"
+        ],
+        "style_size": 512,
+        "style_grayscale": true,
+        "octave_optimizer": "Persistent per-frame Adam within octave; reset moments on grid transfer",
+        "state_codec": "Lossless float32 byte planes and zlib; final nodes omit no-longer-needed Adam state",
+        "native_state": "ram",
+        "proxy_execution": "CPU ray accumulation/CDF; control transport and VGG on selected device",
+        "motion": "Imported normalized interval converted to native cells; reverse uses negated forward interval"
+      },
+      "identity_sha256": "858a46f95643a2a03be42105d105a7fcab2c94d520e3e46f97d30396b0e70488",
+      "execution_sha256": "3dfbbf9f2657c8c3ad442c3ffe751f294f433fff8b819093a5752209cf68377c"
+    }
+  },
+  "density_sum_ratio": {
+    "enst-before": 0.7623509545284402,
+    "enst-after": 0.9472337395773496
+  },
+  "original_render_pixels_preserved": true,
+  "reference_overlaps_render": false,
+  "render_report_sha256": "230246ed5089f6965866d6b0f65323c208eb4e14a0a35fa5f9d9e07c96e4817c",
+  "render_owner_sha256": "1ff1c6d9fa0c62623890c9989d52244f17c81656a013ff62a260f3383dc3699b",
+  "same_eulerian_simulation": true,
+  "scope": "Original TNST/LNST stills and two native ENST direct trials under the agreed front orthographic camera. Feature families and budgets differ. Historical Fire remains unchanged; its preprocessing, image scale and ENST bound are tuned. No complete paper visual reproduction or equal-budget ranking."
+}

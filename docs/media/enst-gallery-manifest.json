@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "description": "Curated production Mitsuba volpath ENST gallery assets for README.md (100% self-rendered; no paper PDF crops).",
+  "assets": {
+    "enst-gallery/fig11-hero-gallery.png": {
+      "size": [
+        1800,
+        1084
+      ],
+      "sha256": "b87702d851507fa70f897269eed6d5881f2be7e819906dec672b4bb1f4f3228d",
+      "sources": {
+        "outputs/enst-fig11-hero-gallery-v1/figure11-4styles-mitsuba-volpath-gallery.png": "59ce4e735747995f30bcfe45408e33fc83d1699b24a889d2037a5315fa9f6c9b"
+      },
+      "renderer": "Mitsuba 3.9.0 / DrJit 1.4.0 volpath, 640x960 @ 2048 spp, 0 deg and +15 deg yaw on unseen Puff006"
+    },
+    "enst-gallery/fig11-multiview-vs-direct.png": {
+      "size": [
+        1574,
+        1154
+      ],
+      "sha256": "af14aeec4910a36a28145ac3dd629cf883c9b2c85de4280e15a32276fcbc1cdc",
+      "sources": {
+        "outputs/enst-blue-wide-density-3cam-200-v1/mitsuba-puff006-yaw0-prod/006-blue-wide-mm.png": "ea6a287b246f346ee074b58496cbbe192da5057caa8d29651fd136e1f6e60608",
+        "outputs/enst-blue-wide-density-3cam-200-v1/mitsuba-puff006-yaw15-prod/006-blue-wide-mm.png": "3a3225d6228e4a11c98d4a1dbd9affa39acb7b50469ed3bc2a7658e033851b9e",
+        "outputs/enst-blue-varied-3cam-200-v1/mitsuba-puff006-yaw0-prod/006-direct20.png": "194cec022e640d67ce3666fb7f0bf0d92d52a0a262754e4757e9446eaef8b597",
+        "outputs/enst-blue-varied-3cam-200-v1/mitsuba-puff006-yaw15-prod/006-direct20.png": "daf4f3f312276b88e0631caf0a3707c453c9f0aa9335e49a4c99c225810cd29f",
+        "outputs/enst-starry-disp-3cam-233-v1/mitsuba-puff006-yaw0-prod/006-starry-disp-cnn.png": "ba1aa6512ecab6e1141a60f9ec425c90c1c8c67d7742dbe9893dff32b22fc212",
+        "outputs/enst-starry-disp-3cam-233-v1/mitsuba-puff006-yaw15-prod/006-starry-disp-cnn.png": "6851dbb5b025ef85d037e29a3259d368658abea3342c509d6d999f64812314b2",
+        "outputs/enst-starry-varied-3cam-233-v1/mitsuba-puff006-yaw0-prod/006-direct8.png": "6f8149a9376d80d96de00e0341932206aae8690f8b9b80de14e59b8088a7cf61",
+        "outputs/enst-starry-varied-3cam-233-v1/mitsuba-puff006-yaw15-prod/006-direct8.png": "05481a912f20ce2fb59b9e732e6cc1ec6046e8de11319e98cdfd54d41a72a1d1"
+      },
+      "renderer": "Mitsuba 3.9.0 / DrJit 1.4.0 volpath, 640x960 @ 2048 spp on unseen Puff006 at 0 deg and +15 deg yaw"
+    },
+    "enst-gallery/dark-matter-jet106.png": {
+      "size": [
+        978,
+        1023
+      ],
+      "sha256": "e327b4354b7f7cc421bbeef3502c6ead993ac8442fa66f8aa17fbd4ab3a51013",
+      "sources": {
+        "outputs/enst-dark-varied12k-jet106-figure8-scattering-v1/render/view-0/106-source.png": "ad398ff765fefc2f56a52b3082419373b214c8cc094b9e0b39714110941db8d1",
+        "outputs/enst-dark-varied12k-jet106-figure8-scattering-v1/render/view-0/106-varied12k.png": "ee77b1ac7f17bcb252979516d2d5e3cfa1c4613674381fba925daecce5e17e7d"
+      },
+      "renderer": "Mitsuba 3.9.0 / DrJit 1.4.0 volpath, 640x960 self-rendered unseen Jet106 (no paper PDF crops)"
+    },
+    "enst-gallery/foam-scale-control.png": {
+      "size": [
+        1029,
+        763
+      ],
+      "sha256": "ab536383d0b657c94b24dcc45200fe7fb9d83ae61471ae91f75fb5c16f5c5475",
+      "sources": {
+        "outputs/enst-foam-fixed-families-motion-studio-v1/Foam-fine-broad-studio-production.png": "ab536383d0b657c94b24dcc45200fe7fb9d83ae61471ae91f75fb5c16f5c5475"
+      },
+      "renderer": "Mitsuba 3.9.0 / DrJit 1.4.0 volpath, 2048 spp moving puff frame 009 (-11 deg), Fine 210px vs Broad 1050px"
+    },
+    "enst-gallery/fire625-scale-transfer.png": {
+      "size": [
+        1212,
+        362
+      ],
+      "sha256": "332cbf06aed0e466072a838f83f8082f92ab477b7a2feac15ea10746754ec9e9",
+      "sources": {
+        "outputs/enst-release625-independent-v1/studio/jet72-matched-studio.png": "332cbf06aed0e466072a838f83f8082f92ab477b7a2feac15ea10746754ec9e9"
+      },
+      "renderer": "Mitsuba 3.9.0 / DrJit 1.4.0 matched studio on Jet72: Source, Original 256, Original 625, Independent 625"
+    },
+    "enst-gallery/figure4-grid-vs-particle.gif": {
+      "size": [
+        620,
+        256
+      ],
+      "frames": 30,
+      "frame_range": [
+        8,
+        95
+      ],
+      "stride": 3,
+      "sha256": "84b771a2b3247bfa7dead3cce23da0768195a7974d3f5e5f3d40a2fb7fb7bf71",
+      "source_directory": "outputs/enst-figure4-billowy90-studio-v1/masters",
+      "renderer": "Mitsuba studio volpath, 4-column Grid vs LNST particle density comparison across frames 008-097"
+    },
+    "enst-gallery/omniview-vnst-comparison.png": {
+      "size": [
+        1660,
+        1148
+      ],
+      "sha256": "ffe927c9a030a6a5c250561295b7abd570ed9c3e9206312d9d3af26d4ee8e3f5",
+      "sources": {
+        "outputs/omniview-vnst-starry-v1/omniview-vnst-comparison.png": "ffe927c9a030a6a5c250561295b7abd570ed9c3e9206312d9d3af26d4ee8e3f5"
+      },
+      "renderer": "Mitsuba 3.9.0 / DrJit 1.4.0 volpath, 384x576 @ 128 spp across 4 orbit views (0, +45, +90, +180 deg) with orbit-matched lights"
+    }
+  }
+}

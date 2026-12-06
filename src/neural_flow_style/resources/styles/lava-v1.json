@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "kind": "generated-style-reference",
+  "file": "lava-v1.png",
+  "sha256": "7de602ba46983078dc1245602d98e8e5c22698fe49abe2b83b245b60eed73cd4",
+  "size": [
+    512,
+    512
+  ],
+  "generation": "Built-in image_gen tool, 2026-10-04",
+  "generation_prompt": "Use case: photorealistic-natural\nAsset type: square lava texture reference for neural fluid color stylization, not a rendered experiment result\nPrimary request: Create a new original close-up photograph-like texture of slowly flowing lava with dark cooled crust and bright narrow incandescent cracks.\nSubject/materials: Irregular rough charcoal-black basalt plates and folded wrinkled crust, separated by branching red-orange and yellow-orange molten fissures. Rich small-scale rocky texture; dark plates occupy most of the image, with fine, connected bright veins and a few wider molten pockets.\nComposition: Straight-on macro surface view, square, edge-to-edge material, even texture scale throughout, no horizon or identifiable landscape, no giant central focal object. Avoid a radial or spiral layout: the spiral comes from the fluid geometry, not from this reference.\nLighting/color: Deep near-black rock, glowing orange-red fissures with bright amber centers, strong contrast and subtle local warm spill on crack edges, restrained whites. Clear crust texture and crisp narrow cracks.\nConstraints: New composition rather than reproducing a stock photo. No text, logos, watermark, borders, flames, smoke, people, objects, or simulation imagery. Opaque background.",
+  "original_generation_sha256": "5a5a5603ff1c99a7b6350e0c4d8bf5c8a32ca72da12403c29eda06f3534ed527",
+  "scope": "New generated lava reference for an authored chocolate appearance adaptation; not a historical paper asset or a copied stock photograph."
+}

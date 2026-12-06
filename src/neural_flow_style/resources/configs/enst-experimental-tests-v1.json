@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "framework": "torch",
+  "scope": "Experimental ENST Torch unit regressions, kept separate from the supported TNST/LNST regression manifest.",
+  "modules": [
+    "tests.unit.test_enst",
+    "tests.unit.test_enst_pipeline",
+    "tests.unit.test_enst_artwork",
+    "tests.unit.test_enst_paper_targets",
+    "tests.unit.test_enst_vdb",
+    "tests.unit.test_enst_preview",
+    "tests.unit.test_enst_cached",
+    "tests.unit.test_enst_inference",
+    "tests.unit.test_enst_direct",
+    "tests.unit.test_enst_view_fit",
+    "tests.unit.test_enst_rendering",
+    "tests.unit.test_enst_comparison",
+    "tests.unit.test_enst_billowy_samples",
+    "tests.unit.test_enst_fig11_density_cnn"
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "schema_version": 2,
+  "complete": true,
+  "passed": true,
+  "kind": "source-chocolate-lava-sequence",
+  "source": {
+    "frame": 79,
+    "frames_available": 120,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+    ],
+    "particles": 53400,
+    "positions_unchanged": true,
+    "ids_unchanged": true,
+    "domain_zyx": [
+      12.8,
+      12.8,
+      12.8
+    ],
+    "resolution_zyx": [
+      200,
+      200,
+      200
+    ],
+    "cache_manifest_sha256": "8d25006e0b94dca0e2a491a44fbad6939ab49202be20ccbe88ff197f411961ba",
+    "cache_frame_sha256": "6730453556a8ed2b103bac21c13a3ab2ba370f01b63b6da0b7ca6a87547c162a"
+  },
+  "optimization": {
+    "default": "torch",
+    "steps": 120,
+    "refine_renderer": "mitsuba-prb",
+    "refine_steps": 10,
+    "film": [
+      256,
+      256
+    ],
+    "spp": 256,
+    "calibration_spp": 1024,
+    "temporal_weight": 0.25,
+    "controls": "One warm palette coordinate per particle; no groups; no physical temperature",
+    "grouped": false,
+    "initializer": "Exact stable-ID carry; independent births initialized by four nearest previous physical positions",
+    "temporal_penalty": "RGB change on surviving particle IDs; no shared groups or geometry control",
+    "evaluation_renderer": "mitsuba",
+    "every_frame_improves_neutral_baseline": true,
+    "torch_derivative": {
+      "ad": 0.043834034353494644,
+      "fd": 0.043833814561367035,
+      "epsilon": 0.02,
+      "relative": 5.014188879735869e-06,
+      "passed": true
+    },
+    "mitsuba_derivative": {
+      "ad": 0.005882631056010723,
+      "fd": 0.005888193845748901,
+      "epsilon": 0.02,
+      "relative": 0.0009447361761356446,
+      "tolerance": 0.05,
+      "spp": 512,
+      "integrator": "prb",
+      "passed": true,
+      "scope": "Native frozen-shape uniform palette direction and mean radiance; not geometry or arbitrary-direction qualification"
+    }
+  },
+  "reference": {
+    "path": "src/neural_flow_style/resources/styles/lava-v1.png",
+    "sha256": "7de602ba46983078dc1245602d98e8e5c22698fe49abe2b83b245b60eed73cd4",
+    "manifest_sha256": "a46d6e5413156e413112a307d2410d350c56139e443ae29876f4c52134e60fdc",
+    "kind": "new-generated-reference",
+    "historical_paper_asset": false,
+    "stock_photo_copied": false
+  },
+  "precision": {
+    "dtype": "float32",
+    "cudnn_allow_tf32": false,
+    "matmul_allow_tf32": false,
+    "cudnn_benchmark": false
+  },
+  "rendering": {
+    "versions": {
+      "mitsuba": "3.9.0",
+      "drjit": "1.4.0"
+    },
+    "variant": "cuda_ad_rgb",
+    "integrator": "path",
+    "native_film": [
+      512,
+      512
+    ],
+    "spp": 2048,
+    "configuration_resource": "src/neural_flow_style/resources/configs/lnst-chocolate-lava-v1.json",
+    "camera": {
+      "offset": [
+        0.0,
+        0.4,
+        2.7
+      ],
+      "target_fraction": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "fov": 32.0
+    },
+    "exposure_ev": 0.0,
+    "isovalue": 0.075,
+    "roughness": 0.24,
+    "liquid_meshing": false,
+    "extra_filter": false,
+    "emission": false,
+    "framing": {
+      "domain_corners_uv": [
+        [
+          0.7644107991819289,
+          0.27719300242375733
+        ],
+        [
+          0.8777297179942222,
+          0.07099270023295629
+        ],
+        [
+          0.7767089787961732,
+          0.8142728380887077
+        ],
+        [
+          0.9033385189663723,
+          0.8398751630635717
+        ],
+        [
+          0.2355892008180711,
+          0.27719300242375733
+        ],
+        [
+          0.12227028200577783,
+          0.07099270023295629
+        ],
+        [
+          0.22329102120382677,
+          0.8142728380887077
+        ],
+        [
+          0.0966614810336277,
+          0.8398751630635717
+        ]
+      ],
+      "required_margin": 0.05
+    },
+    "actual_source_result_films": 240
+  },
+  "input_sha256": {
+    "src/neural_flow_style/optimization/lava.py": "e02884d2146b5a9dede08ca07b58ffcf7dcec0d004094d3de01e94381e132c08",
+    "src/neural_flow_style/rendering/implicit_liquid.py": "42f9b42534d948b7f304052d2aec5906894206a8181261a638c8aa93a8930160",
+    "src/neural_flow_style/particles/reconstruction.py": "bbb1ef3d13a102cb6aaae0db272c4c70cb3fcfb03fc51f830be8f389e77e2947",
+    "src/neural_flow_style/particles/surface.py": "42e71bfd29f72b6f3de130401ca23affd00c1159626612386b194872b97c33e6",
+    "src/neural_flow_style/particles/cache.py": "3cb274e4f7483751ea07343c1e0ee32e1a631e8f378668bc2547e7ecc999442a",
+    "src/neural_flow_style/particles/foam.py": "922193ba08c158002973f6ed9ad351a53dae4d2e6ed94a96f2bd1836c33fe990",
+    "src/neural_flow_style/presentation/foam.py": "6179e05fa11955a5bf630da0ec2e9776bb1293160cc9a94afd0774f603178cab",
+    "src/neural_flow_style/transport/primitives.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+    "src/neural_flow_style/rendering/mitsuba.py": "e6ab10cc5a0fe628bacf16f8c65a88819906cf9b782e2eac75faa1462e514868",
+    "src/neural_flow_style/workflows/lava.py": "a779b89df9474cd2cce6cbdb4ca0a76d2ed03a4687b558f4d9abe513d637af0d",
+    "src/neural_flow_style/optimization/lava_sequence.py": "e2438485a717285f824f9faa90ca1c278dd0e485e5122c41e131f19a9aacd633",
+    "src/neural_flow_style/features/lnst.py": "30c96872286b78b4e934f4e17dd4d98e0d9eaeef2936aef3a8813b911c09e68d",
+    "src/neural_flow_style/features/vgg.py": "3c193f05f9ed225896eca789875b8e913db179f12160e0e0705c9e76fd083967",
+    "src/neural_flow_style/features/vgg_constants.py": "82d3101ead3202633525f55c0fbbad2ad88e14af55dc63c1f329520619eafa82",
+    "src/neural_flow_style/resources/configs/lnst-chocolate-lava-v1.json": "2379ead906db1800ea21c32786ce847110ee1f7be817de668658a84262c4c468",
+    "src/neural_flow_style/resources/styles/lava-v1.json": "a46d6e5413156e413112a307d2410d350c56139e443ae29876f4c52134e60fdc",
+    "outputs/chocolate-continuous-native-v1/cache/manifest.json": "8d25006e0b94dca0e2a491a44fbad6939ab49202be20ccbe88ff197f411961ba",
+    "work/lnst-vgg-official/model/model.json": "91d276dc1b69edbe048a1ab009d33840b6679ab913af6455be363f10cf841d26",
+    "work/lnst-vgg-official/model/weights.npz": "47112fabda0085570f56265e6ce154b54443fb40e385940f9c5436d7b8a20be3",
+    "src/neural_flow_style/resources/styles/lava-v1.png": "7de602ba46983078dc1245602d98e8e5c22698fe49abe2b83b245b60eed73cd4",
+    "outputs/chocolate-continuous-native-v1/raw/scene.json": "74aa38001b6612c704787d09b052d33b714d7edf58cde8cae978109b80eab646",
+    "work/runtimes/sph/bin/data/models/sphere.obj": "cdb8f33480257076d5047cafce4f74ad2f810c0f655e2ca5917723f0d50811b3"
+  },
+  "ignored_evidence": {
+    "run": "outputs/chocolate-lava-full-sequence-v1",
+    "report_sha256": "142f973b758d19d79f43f1b4546f96e70c22e30ad667cf7f12f70f3cbf72d275",
+    "owner_sha256": "86e1b6bdd593593cc1dad4590f77bf537606d06edc20985c5e4ede98bae0f3de",
+    "frame_journal_sha256": "ae0396d12537f1918fc0a881e00164892fa7258323f7ed301582016e4dc10e7f"
+  },
+  "assets": {
+    "docs/media/lnst-chocolate-lava.png": {
+      "sha256": "06a39f1a56d406bef2cbbde614f0671aa84d14ae670c5b6e61bf3c3a3c97d7e2",
+      "bytes": 177169,
+      "size": [
+        512,
+        624
+      ]
+    },
+    "docs/media/lnst-chocolate-lava-comparison.png": {
+      "sha256": "086fdfde34db19be3a0bd8ef0613941cc107fc84d29171674a9a840fca0a9fa6",
+      "bytes": 263385,
+      "size": [
+        1024,
+        624
+      ]
+    },
+    "docs/media/lnst-chocolate-lava-sequence.gif": {
+      "sha256": "1080dddaa2392d6a7b44e3ce841b2b47e852e16af2ebff81a133148f391cf88f",
+      "bytes": 4554273,
+      "size": [
+        640,
+        352
+      ]
+    }
+  },
+  "composition": {
+    "reference_margin_xyxy": [
+      0,
+      512,
+      512,
+      624
+    ],
+    "result_pixels_unchanged": true,
+    "still_resize": false,
+    "gif_resize": "Lanczos 512 to320; captions above the film"
+  },
+  "readback": {
+    "source_ids_positions": true,
+    "stable_id_carry": true,
+    "native_palette_and_spatial_rgb": true,
+    "exact_native_field_renderer_bindings": true,
+    "repeat_tolerance": 2e-06,
+    "repeat_density_error": 2.980232238769531e-07,
+    "repeat_rgb_error": 5.364418029785156e-07,
+    "linear_exr_and_png": true,
+    "composed_png": true,
+    "all_gif_frames": true,
+    "immutable_inputs": true,
+    "actual_films": 240
+  },
+  "scope": "Full120-frame reflected appearance adaptation with fixed source motion and actual per-frame optimization/rendering. No thermal emission, geometry optimization, paper-image equivalence or universal gradient/production qualification."
+}

@@ -1,0 +1,4 @@
+# Preserve bundled upstream source bytes, including its original whitespace.
+src/neural_flow_style/resources/reference/*.py -whitespace
+src/neural_flow_style/resources/reference/scene/*.py -whitespace
+src/neural_flow_style/resources/licenses/splishsplash-MIT.txt -whitespace

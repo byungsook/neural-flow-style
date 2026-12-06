@@ -1,0 +1,9 @@
+[project]
+name = "neural-flow-style-feature-export"
+version = "2.0.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["tensorflow-cpu==2.20.0", "numpy==2.4.6"]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]

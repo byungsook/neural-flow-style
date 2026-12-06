@@ -1,0 +1,88 @@
+cff-version: 1.2.0
+message: "Please cite the TNST, LNST, ENST, Omniview VNST, or VNCA paper for the method you use."
+type: software
+title: "Neural Flow Style"
+version: "2.0.0"
+authors:
+  - family-names: "Kim"
+    given-names: "Byungsoo"
+license: MIT
+references:
+  - type: article
+    title: "Transport-Based Neural Style Transfer for Smoke Simulations"
+    authors:
+      - family-names: "Kim"
+        given-names: "Byungsoo"
+      - family-names: "Azevedo"
+        given-names: "Vinicius C."
+      - family-names: "Gross"
+        given-names: "Markus"
+      - family-names: "Solenthaler"
+        given-names: "Barbara"
+    journal: "ACM Transactions on Graphics"
+    volume: "38"
+    issue: "6"
+    start: "188:1"
+    end: "188:11"
+    year: 2019
+    doi: "10.1145/3355089.3356560"
+    url: "https://cgl.ethz.ch/publications/papers/paperKim19c.php"
+  - type: article
+    title: "Lagrangian Neural Style Transfer for Fluids"
+    authors:
+      - family-names: "Kim"
+        given-names: "Byungsoo"
+      - family-names: "Azevedo"
+        given-names: "Vinicius C."
+      - family-names: "Gross"
+        given-names: "Markus"
+      - family-names: "Solenthaler"
+        given-names: "Barbara"
+    journal: "ACM Transactions on Graphics"
+    volume: "39"
+    issue: "4"
+    year: 2020
+    url: "https://cgl.ethz.ch/publications/papers/paperKim20a.php"
+  - type: article
+    title: "Efficient Neural Style Transfer for Volumetric Simulations"
+    authors:
+      - family-names: "Aurand"
+        given-names: "Joshua"
+      - family-names: "Ortiz"
+        given-names: "Raphael"
+      - family-names: "Nauer"
+        given-names: "Silvia"
+      - family-names: "Azevedo"
+        given-names: "Vinicius C."
+    journal: "ACM Transactions on Graphics"
+    volume: "41"
+    issue: "6"
+    year: 2022
+    doi: "10.1145/3550454.3555517"
+    url: "https://studios.disneyresearch.com/2022/11/30/efficient-neural-style-transfer-for-volumetric-simulations/"
+  - type: conference-paper
+    title: "Making Magic with 3D Volume Style Transfer"
+    authors:
+      - family-names: "Tollec"
+        given-names: "Marie"
+      - family-names: "Navarro"
+        given-names: "Mike"
+    collection-title: "ACM SIGGRAPH 2024 Talks"
+    year: 2024
+    doi: "10.1145/3641233.3664340"
+  - type: conference-paper
+    title: "Volumetric Temporal Texture for Smoke Stylization using Dynamic Radiance Fields"
+    authors:
+      - family-names: "Wang"
+        given-names: "Dongqing"
+      - family-names: "Pajouheshgar"
+        given-names: "Ehsan"
+      - family-names: "Xu"
+        given-names: "Yitao"
+      - family-names: "Zhang"
+        given-names: "Tong"
+      - family-names: "Süsstrunk"
+        given-names: "Sabine"
+    collection-title: "Proceedings of the British Machine Vision Conference (BMVC)"
+    year: 2025
+    url: "https://bmvc2025.bmva.org/proceedings/18/"

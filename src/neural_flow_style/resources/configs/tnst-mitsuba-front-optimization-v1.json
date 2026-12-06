@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "full": {
+    "updates_per_scale": 20,
+    "learning_rates": [
+      0.002,
+      0.002,
+      0.001
+    ]
+  },
+  "finetune": {
+    "updates": 10,
+    "learning_rate": 0.001
+  },
+  "feature_film": {
+    "width": 200,
+    "height": 300
+  },
+  "primal_spp": 2048,
+  "reverse_spp": 512,
+  "evaluation_spp": 2048,
+  "batch_spp": 32,
+  "evaluation_seeds": [
+    1510000000,
+    1510100000,
+    1510200000,
+    1510300000
+  ],
+  "seed": 810000000,
+  "maximum_increment_cells": 25,
+  "majorant_multiplier": 1.25
+}

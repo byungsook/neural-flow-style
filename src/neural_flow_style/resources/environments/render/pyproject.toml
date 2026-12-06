@@ -1,0 +1,9 @@
+[project]
+name = "neural-flow-style-render-tools"
+version = "2.0.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["mitsuba==3.9.0", "drjit==1.4.0", "numpy==2.4.6", "pillow==12.3.0"]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]

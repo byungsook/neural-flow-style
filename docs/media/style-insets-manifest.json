@@ -1,0 +1,761 @@
+{
+  "schema_version": 2,
+  "complete": true,
+  "passed": true,
+  "assets": [
+    {
+      "file": "tnst-gallery/net-reference.png",
+      "sha256": "39cf3d5c4c458f328fcbb026977176f887afb5e03edc99498bcb6103fc51b5dc",
+      "bytes": 144686,
+      "method": "TNST",
+      "example": "net",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/net.png",
+      "original_sha256": "b08b07c7a8cb1e3379aa088cb9a6e43c78874cc6334cd3a2a07be5035d347667",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/square-reference.png",
+      "sha256": "39eeac8b143e4339e6078dcdb7e74ae1e03c6d91a60db91cc3237eea5121274e",
+      "bytes": 141431,
+      "method": "TNST",
+      "example": "square",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/square.png",
+      "original_sha256": "30a6c4173f2de9044fa08ee12dd9d46f015e8ac230e0c578024884dac392d560",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/cloud-reference.png",
+      "sha256": "d43b24c42ee1222914bd42ba89a4bb2137bf18014b582f4d7dc3bbd82768d08f",
+      "bytes": 142041,
+      "method": "TNST",
+      "example": "cloud",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/cloud.png",
+      "original_sha256": "5f7784c59a98dea86fe9564892d4b8322a1a92e38a58615d54b2bbd13b692e4c",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/flower-reference.png",
+      "sha256": "8833ca08641b0d5535b228d108006ee492cad479b4d74c521b2fed49f9a01935",
+      "bytes": 143197,
+      "method": "TNST",
+      "example": "flower",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/flower.png",
+      "original_sha256": "75d7bb068258a1fd07e817675ff7e70ee9516937062ee4500f0bc5d9ee7349e9",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/fluffy-reference.png",
+      "sha256": "86fc74df721e564a08fe296363eb1f78e3e00d699798a15089aa9fe9b0b4960f",
+      "bytes": 140116,
+      "method": "TNST",
+      "example": "fluffy",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/fluffy.png",
+      "original_sha256": "a0fc6c1b25a551f43431de3392d59b5cc430a415d5c6251edbde194bad1833f2",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/ribbon-reference.png",
+      "sha256": "f3cc4c4a94aa92b3a0517f400ceb4c3bf8906d4887cd195401e7afd5276b9577",
+      "bytes": 141514,
+      "method": "TNST",
+      "example": "ribbon",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/ribbon.png",
+      "original_sha256": "6a869f93da214c7d5f83072e3011b44da9d3cfba4b0e3f3d415ed09084446f5e",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/fire-reference.png",
+      "sha256": "d7b21958764932aee7542a7ac6b71870d076b3a7734c64e1c8322b604b433778",
+      "bytes": 158169,
+      "method": "TNST",
+      "example": "fire",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/fire.png",
+      "original_sha256": "ab99f3395f691fe777b7cf398b9920ff7dc7d678b18a3f6780c4ae1cca13dc22",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": {
+        "name": "fire",
+        "filename": "fire.png",
+        "sha256": "650e27b5cc84ed87b7b946d22fe1cb49ce021b510dff4ccf994f7af13f5fca29",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/fire.png",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/volcano-reference.png",
+      "sha256": "01f9aae8480e886852f5c58393ae352044f74a2bfe1dccc8e525ed016e1cb586",
+      "bytes": 162566,
+      "method": "TNST",
+      "example": "volcano",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/volcano.png",
+      "original_sha256": "b5ed4b53e67d4e3d60a26fa1aa13490c4c980b5caf3b2e6a739a723e8ef8d824",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": {
+        "name": "volcano",
+        "filename": "volcano.png",
+        "sha256": "72f2bba37f14d806b536d5c3c3f8bc464d368bcfc72fbd930b615a5599138626",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/volcano.png",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/nude-reference.png",
+      "sha256": "ddcdaeccf07cfbd5b8bc17b8ee4564467802d659fec2a74ecbb643b455ad0d63",
+      "bytes": 155130,
+      "method": "TNST",
+      "example": "nude",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/nude.png",
+      "original_sha256": "f0e08e7e9ef48b50cdc558dcae04a14f9f07ba119994a2710b4ed2c9f8e4bba0",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": {
+        "name": "seated-nude",
+        "filename": "seated-nude.jpg",
+        "sha256": "f398757cfb5346842c3bc309ca65d03381b38b1f5f8d7c60abe68a804a405cf1",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/seated-nude.jpg",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/starry-reference.png",
+      "sha256": "24cbb71a39f7d6ea7805500246842f1d0f375cdaa00ec49c8d26a0744b3bdd49",
+      "bytes": 160391,
+      "method": "TNST",
+      "example": "starry",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/starry.png",
+      "original_sha256": "1ed987b8f0db3c037ddc543a51f1267a62afba4aa3576f6d8e9afa593c1c7777",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": {
+        "name": "starry",
+        "filename": "starry.jpg",
+        "sha256": "bd7efa364a0bc3ffcd10abb27d4aaffe97cda3bc4e40011a971202c7febe04c4",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/starry.jpg",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/stroke-reference.png",
+      "sha256": "2206fc319befcad797f2daebba7e2a7f1b982812dbda4c972c71168a65990c0d",
+      "bytes": 159673,
+      "method": "TNST",
+      "example": "stroke",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/stroke.png",
+      "original_sha256": "8a0eae489a2f3154d10e96af58c56a4d5a6bc8a6f76ae77641a0754b47307d47",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": {
+        "name": "blue_strokes",
+        "filename": "blue_strokes.jpg",
+        "sha256": "4f19cf514fef7e2dce5d357b9a65414de12c03ed4c219fe4a41d653d3b9b509a",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/blue_strokes.jpg",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/spiral-reference.png",
+      "sha256": "3136ffd7c7cc88a7e01c30f025ee185715bf4d6094df3ee1ed6d00c3e5241548",
+      "bytes": 159883,
+      "method": "TNST",
+      "example": "spiral",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/spiral.png",
+      "original_sha256": "871039b4e58e739836ee9b50d771c1e6d3bcff74fa7779c7b65d884d8ccec1cb",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": {
+        "name": "pattern1",
+        "filename": "pattern1.png",
+        "sha256": "5651124468a1113b2366af8c4b9d029570f4344ce4c093f1798de8d7a4f1686d",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/pattern1.png",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/net-a0-01-reference.png",
+      "sha256": "1285df05348fb3218a10cfef0cff358241a4ebd0f494549652747b3db709d621",
+      "bytes": 144634,
+      "method": "TNST",
+      "example": "net_a0.01",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/net-a0-01.png",
+      "original_sha256": "00528ed019987109ed17e863460e62287e68835a20f2e1973bee8c23d5a0d17b",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/net-a1-reference.png",
+      "sha256": "0e8363d4e88cac8b61ac9bb718fb71276a8f7dd5a7c2f9ca121b41f700aaa49f",
+      "bytes": 138634,
+      "method": "TNST",
+      "example": "net_a1",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/net-a1.png",
+      "original_sha256": "856e6a0893e9199982f7d7fa782e304cb358a308237f69b8e67462bc2f26c8cb",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/net-str-reference.png",
+      "sha256": "a2afc011305e84790546c9fe41572fef38938b192b095a9a18b26aa65d364e0b",
+      "bytes": 146370,
+      "method": "TNST",
+      "example": "net_str",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/net-str.png",
+      "original_sha256": "6333f1019e0e54d9c730cb8530cfecfdee43ca7a51f57779209f362f94ccae86",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/net-right-reference.png",
+      "sha256": "fed3aae8d3533ddcff20ea13dc0fd3133f1d41dc5845b4c3829298d9d3023543",
+      "bytes": 140107,
+      "method": "TNST",
+      "example": "net_right",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/net-right.png",
+      "original_sha256": "dd29bc8c276cca51780a24f436968d73d4e721f99e7c6afa01250a8b2b317135",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/net-top-reference.png",
+      "sha256": "67d5aaf955ca52f94ca4acf7b24dc386d76f755774fd4ada81e51d4c364bd546",
+      "bytes": 139848,
+      "method": "TNST",
+      "example": "net_top",
+      "size": [
+        320,
+        576
+      ],
+      "original": "tnst-gallery/net-top.png",
+      "original_sha256": "34ab3bfdcb84b237abe56c9affc654df5ad9e30296874e2174a85325ba357310",
+      "original_manifest_sha256": "75ff4418fe6517ab13dad4614cf6eccd08d1c37f8f7d2d8d3537468feb67c8cc",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "lnst-gallery/net-reference.png",
+      "sha256": "2ba4358b75dc70992fbecd99261a54ff952215b23045d2a0f7c36c7fc7297df0",
+      "bytes": 163951,
+      "method": "LNST",
+      "example": "net",
+      "size": [
+        320,
+        576
+      ],
+      "original": "lnst-gallery/net.png",
+      "original_sha256": "ffc3e1267a42db2f56d7121c1cd0b6f52a8f8d11ae1c16dcbfb7d3f91da0378a",
+      "original_manifest_sha256": "4b58240e592a3861711ca3c9531291d9da2ea3b3453bce740266d7e03b42648d",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "lnst-gallery/square-reference.png",
+      "sha256": "e8393c1cff40fe0b87671e7c8f5b6d17d928bce2b2dc3bf01461b506a911e338",
+      "bytes": 167653,
+      "method": "LNST",
+      "example": "square",
+      "size": [
+        320,
+        576
+      ],
+      "original": "lnst-gallery/square.png",
+      "original_sha256": "0ef86a16aecf79ce758e2d78cfd63f767c08d2bd25596b098a57a0f793d13438",
+      "original_manifest_sha256": "4b58240e592a3861711ca3c9531291d9da2ea3b3453bce740266d7e03b42648d",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "lnst-gallery/cloud-reference.png",
+      "sha256": "643d2baf1dee17d10fb6dabdd270eb52cab0ab2c942139ddda80dcf4c47d5d00",
+      "bytes": 155058,
+      "method": "LNST",
+      "example": "cloud",
+      "size": [
+        320,
+        576
+      ],
+      "original": "lnst-gallery/cloud.png",
+      "original_sha256": "8a6c378c729e8a57244c87df529620bcdcf1eec467b086baa611cb1917e4a6f0",
+      "original_manifest_sha256": "4b58240e592a3861711ca3c9531291d9da2ea3b3453bce740266d7e03b42648d",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "lnst-gallery/flower-reference.png",
+      "sha256": "e7700306018b174a74fd5a4fc77fc7e0f3e7b2bf493507ae7c832543ef8cee60",
+      "bytes": 159013,
+      "method": "LNST",
+      "example": "flower",
+      "size": [
+        320,
+        576
+      ],
+      "original": "lnst-gallery/flower.png",
+      "original_sha256": "12cbca59b1c54eb7e81964e3a4932e0f2a182b3cf4f28df60b039cb1b30178e5",
+      "original_manifest_sha256": "4b58240e592a3861711ca3c9531291d9da2ea3b3453bce740266d7e03b42648d",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "lnst-gallery/fluffy-reference.png",
+      "sha256": "064b06e6a8d16f043db00fd862b5690459c57e978c305507249fb936d81583ec",
+      "bytes": 155383,
+      "method": "LNST",
+      "example": "fluffy",
+      "size": [
+        320,
+        576
+      ],
+      "original": "lnst-gallery/fluffy.png",
+      "original_sha256": "803f765d2dc83d884c844217a2fbf1933504af34464ef8e28c0df245855c91b0",
+      "original_manifest_sha256": "4b58240e592a3861711ca3c9531291d9da2ea3b3453bce740266d7e03b42648d",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "lnst-gallery/ribbon-reference.png",
+      "sha256": "b494fedbd410691976a175ad0f4dc29e53d5271fb10f61e8f023561c2fbaf299",
+      "bytes": 158853,
+      "method": "LNST",
+      "example": "ribbon",
+      "size": [
+        320,
+        576
+      ],
+      "original": "lnst-gallery/ribbon.png",
+      "original_sha256": "6f02980062407b20845e785955f2ddfac8833d8637e7b6beba64f00e333d21cd",
+      "original_manifest_sha256": "4b58240e592a3861711ca3c9531291d9da2ea3b3453bce740266d7e03b42648d",
+      "style_target": null,
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "lnst-gallery/fire-reference.png",
+      "sha256": "b867e200aac572b1bd9e6be6bd82f0ead5cd5e2614167d5b4d182016500eff21",
+      "bytes": 172732,
+      "method": "LNST",
+      "example": "fire",
+      "size": [
+        320,
+        576
+      ],
+      "original": "lnst-gallery/fire.png",
+      "original_sha256": "8f4855822cf1fa39cc5dbfb2f7eab24929e78339e1372eace1ae0beb3a9e5cc7",
+      "original_manifest_sha256": "4b58240e592a3861711ca3c9531291d9da2ea3b3453bce740266d7e03b42648d",
+      "style_target": {
+        "name": "fire",
+        "filename": "fire.png",
+        "sha256": "650e27b5cc84ed87b7b946d22fe1cb49ce021b510dff4ccf994f7af13f5fca29",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/fire.png",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "lnst-gallery/volcano-reference.png",
+      "sha256": "eebcaf08e346cbeb5cf1ead100fe09b96662053cdf8557a5057a7f9fc7f136e8",
+      "bytes": 179400,
+      "method": "LNST",
+      "example": "volcano",
+      "size": [
+        320,
+        576
+      ],
+      "original": "lnst-gallery/volcano.png",
+      "original_sha256": "c102de9bed742582e084ffc867a8569954bb5231faeafc54d95eda0b1d12192a",
+      "original_manifest_sha256": "4b58240e592a3861711ca3c9531291d9da2ea3b3453bce740266d7e03b42648d",
+      "style_target": {
+        "name": "volcano",
+        "filename": "volcano.png",
+        "sha256": "72f2bba37f14d806b536d5c3c3f8bc464d368bcfc72fbd930b615a5599138626",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/volcano.png",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "lnst-gallery/nude-reference.png",
+      "sha256": "18936087371e260d8ef9703f99ed0afbf23902d1a629f0372bdd15445168344e",
+      "bytes": 169726,
+      "method": "LNST",
+      "example": "nude",
+      "size": [
+        320,
+        576
+      ],
+      "original": "lnst-gallery/nude.png",
+      "original_sha256": "1a8cb2d8a12d6cdc9275a44b7fea41d1d18d5d8978523c7576d9e8b6a352e46e",
+      "original_manifest_sha256": "4b58240e592a3861711ca3c9531291d9da2ea3b3453bce740266d7e03b42648d",
+      "style_target": {
+        "name": "seated-nude",
+        "filename": "seated-nude.jpg",
+        "sha256": "f398757cfb5346842c3bc309ca65d03381b38b1f5f8d7c60abe68a804a405cf1",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/seated-nude.jpg",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "lnst-gallery/starry-reference.png",
+      "sha256": "46ae7c8801bac5618010b0725b533f46357202d2782b0de55bc5d9914e774eac",
+      "bytes": 176245,
+      "method": "LNST",
+      "example": "starry",
+      "size": [
+        320,
+        576
+      ],
+      "original": "lnst-gallery/starry.png",
+      "original_sha256": "0ac0343a45b7334b5dc230334837b8f7895ddae2b4f019ff34e7b0d4d73e2656",
+      "original_manifest_sha256": "4b58240e592a3861711ca3c9531291d9da2ea3b3453bce740266d7e03b42648d",
+      "style_target": {
+        "name": "starry",
+        "filename": "starry.jpg",
+        "sha256": "bd7efa364a0bc3ffcd10abb27d4aaffe97cda3bc4e40011a971202c7febe04c4",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/starry.jpg",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "lnst-gallery/stroke-reference.png",
+      "sha256": "749cf5c60fc9036d177ae54c28f834aa16d70cb3bd78fe1e2641dd4ed6c71d3f",
+      "bytes": 171906,
+      "method": "LNST",
+      "example": "stroke",
+      "size": [
+        320,
+        576
+      ],
+      "original": "lnst-gallery/stroke.png",
+      "original_sha256": "c582152a58ece86da5174d6e87192eda218ca12ce3bca132c48cb5143253059c",
+      "original_manifest_sha256": "4b58240e592a3861711ca3c9531291d9da2ea3b3453bce740266d7e03b42648d",
+      "style_target": {
+        "name": "blue_strokes",
+        "filename": "blue_strokes.jpg",
+        "sha256": "4f19cf514fef7e2dce5d357b9a65414de12c03ed4c219fe4a41d653d3b9b509a",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/blue_strokes.jpg",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    },
+    {
+      "file": "lnst-gallery/spiral-reference.png",
+      "sha256": "31d74438f5d939695471a363729d462ff49809f56be321798c0eef14b4aeba5e",
+      "bytes": 174946,
+      "method": "LNST",
+      "example": "spiral",
+      "size": [
+        320,
+        576
+      ],
+      "original": "lnst-gallery/spiral.png",
+      "original_sha256": "61bf8f5a1a35fbdad6ab61f924b2da60b76dc71fd633b5186be3fb8d564531c4",
+      "original_manifest_sha256": "4b58240e592a3861711ca3c9531291d9da2ea3b3453bce740266d7e03b42648d",
+      "style_target": {
+        "name": "pattern1",
+        "filename": "pattern1.png",
+        "sha256": "5651124468a1113b2366af8c4b9d029570f4344ce4c093f1798de8d7a4f1686d",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/pattern1.png",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "reference_margin_xyxy": [
+        0,
+        480,
+        320,
+        576
+      ],
+      "result_pixels_unchanged": true,
+      "pixel_readback_passed": true
+    }
+  ],
+  "image_reference_count": 12,
+  "result_count": 29,
+  "scope": "Reference images or feature/control captions occupy a separate 96-pixel margin below identical 320x480 result panels; no reference covers rendered pixels."
+}

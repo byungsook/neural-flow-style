@@ -1,0 +1,1310 @@
+{
+  "schema_version": 1,
+  "complete": true,
+  "passed": true,
+  "method": "TNST",
+  "examples": 17,
+  "renderer": "Mitsuba",
+  "variant": "cuda_ad_rgb",
+  "versions": {
+    "mitsuba": "3.9.0",
+    "drjit": "1.4.0",
+    "numpy": "2.4.6",
+    "pillow": "12.3.0"
+  },
+  "quality": {
+    "width": 640,
+    "height": 960,
+    "spp": 2048,
+    "batch_spp": 16
+  },
+  "scene_resource_sha256": "e5c48a963b2a6ab1fb66b7a6396ce89b9f48ebb5a2a063199eca686866a4f979",
+  "scene_xml_sha256": "fdc4714c10ab0edb1a3e4a4ba64fe1e472b31e06418d44547bae7ef49a77b543",
+  "render_report_sha256": "f8d56793501f56226c6f3045e3890770f90a9560cf164cd03887b82b7aecb78f",
+  "exposure_ev": -0.3,
+  "resize": "Lanczos to 320x480 from verified 640x960 result master; no source panel or reference overlay",
+  "assets": [
+    {
+      "file": "tnst-gallery/net.png",
+      "example": "net",
+      "sha256": "b08b07c7a8cb1e3379aa088cb9a6e43c78874cc6334cd3a2a07be5035d347667",
+      "bytes": 141568,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "41cf021efe1f963995b045e8f96ad4587148996c205b952a8dce9be7ddd4ae9b",
+      "owner_sha256": "6a43bda62d63378baff75d8b9391067e3b04d50517000c9d7ec8463f8f91db84",
+      "source_sha256": {
+        "run_tnst_example.py": "afd42a34ab9289d466379a5bcd1d93783af9c75ad3fc4b01454595e0f4658e9b",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "0845db6032416d072cfb7b63f79c7f361a36b036878496576f4340010b5b3c22",
+        "tnst_example_specs.py": "da8123cd8459cb245af5d0b5dd31699db604998423bd4a64d41372b2115343ca",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "256319db943f0f61b3927b3b0319c8e76811b37e86cf2b03612a876e31ba18a7",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "7f2967deba0854c51d65de0a9098cc35ea805bd97ff016dc8b19eabd10e2f61a",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "7a6c36c16352343259593c3135bfeb4d1b12a8f729dca9935712409f90bf1ef6",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "b3f58211d35a9a95d80311f19ac7c4f4d4eccd93e7b7c005bf99c5635c01ff8d",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "ae5dd253576e2f702801e4a1cbadc4c98f71ea03a9170796f0bb4796c74f94c8",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "271bd4905169c5cd93bf6e50f2bd1f5eae5cf9d4d5d26902ae4a11179b331202",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 68.13931274414062,
+          "final_loss": 5.142190933227539,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "865a3cd425e5286b910359f8968704305cdb1f5d52ce40a24a0d498400e5838d"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "865a3cd425e5286b910359f8968704305cdb1f5d52ce40a24a0d498400e5838d"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": null,
+      "optimization_baseline": "999903c",
+      "display_layout": "result-only",
+      "render_input_label": "net",
+      "displayed_input_sha256": "865a3cd425e5286b910359f8968704305cdb1f5d52ce40a24a0d498400e5838d",
+      "render_preview_sha256": "a75cd923ae5e178cbc67446199464e34deae5f185a2a94729bc70b4e7a325bfd",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/square.png",
+      "example": "square",
+      "sha256": "30a6c4173f2de9044fa08ee12dd9d46f015e8ac230e0c578024884dac392d560",
+      "bytes": 137661,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "f41070e7712e17004fa3788b469b244da4b9cd7b410ec1fa2303e0720268f49c",
+      "owner_sha256": "eb746d474a68f597a511f69e2562a2bc739985b8ca4800d165bc639884252492",
+      "source_sha256": {
+        "run_tnst_example.py": "afd42a34ab9289d466379a5bcd1d93783af9c75ad3fc4b01454595e0f4658e9b",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "0845db6032416d072cfb7b63f79c7f361a36b036878496576f4340010b5b3c22",
+        "tnst_example_specs.py": "da8123cd8459cb245af5d0b5dd31699db604998423bd4a64d41372b2115343ca",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "256319db943f0f61b3927b3b0319c8e76811b37e86cf2b03612a876e31ba18a7",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "7f2967deba0854c51d65de0a9098cc35ea805bd97ff016dc8b19eabd10e2f61a",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "7a6c36c16352343259593c3135bfeb4d1b12a8f729dca9935712409f90bf1ef6",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "b3f58211d35a9a95d80311f19ac7c4f4d4eccd93e7b7c005bf99c5635c01ff8d",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "ae5dd253576e2f702801e4a1cbadc4c98f71ea03a9170796f0bb4796c74f94c8",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "271bd4905169c5cd93bf6e50f2bd1f5eae5cf9d4d5d26902ae4a11179b331202",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 96.11493682861328,
+          "final_loss": 50.18422317504883,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "616cf405e9706c212fed4f4fb3394bdf969ee46131ffa67ff783218b0ce7aa13"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "616cf405e9706c212fed4f4fb3394bdf969ee46131ffa67ff783218b0ce7aa13"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": null,
+      "optimization_baseline": "999903c",
+      "display_layout": "result-only",
+      "render_input_label": "square",
+      "displayed_input_sha256": "616cf405e9706c212fed4f4fb3394bdf969ee46131ffa67ff783218b0ce7aa13",
+      "render_preview_sha256": "0130c7a8ca94fbded382deb7efea45c148327c788a883c74893bb600021726fa",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/cloud.png",
+      "example": "cloud",
+      "sha256": "5f7784c59a98dea86fe9564892d4b8322a1a92e38a58615d54b2bbd13b692e4c",
+      "bytes": 138467,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "425bada54d239de7faa10f517bacffaa745b7493a9370be1812b96544570a193",
+      "owner_sha256": "c4358650ae5e5d233c5289a27372f552ee31e2274dfa707932764786910869ce",
+      "source_sha256": {
+        "run_tnst_example.py": "afd42a34ab9289d466379a5bcd1d93783af9c75ad3fc4b01454595e0f4658e9b",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "0845db6032416d072cfb7b63f79c7f361a36b036878496576f4340010b5b3c22",
+        "tnst_example_specs.py": "da8123cd8459cb245af5d0b5dd31699db604998423bd4a64d41372b2115343ca",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "256319db943f0f61b3927b3b0319c8e76811b37e86cf2b03612a876e31ba18a7",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "7f2967deba0854c51d65de0a9098cc35ea805bd97ff016dc8b19eabd10e2f61a",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "7a6c36c16352343259593c3135bfeb4d1b12a8f729dca9935712409f90bf1ef6",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "b3f58211d35a9a95d80311f19ac7c4f4d4eccd93e7b7c005bf99c5635c01ff8d",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "ae5dd253576e2f702801e4a1cbadc4c98f71ea03a9170796f0bb4796c74f94c8",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "271bd4905169c5cd93bf6e50f2bd1f5eae5cf9d4d5d26902ae4a11179b331202",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 100.47242736816406,
+          "final_loss": -133.51785278320312,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "ccdcb8ae6018169ed497668dc4697169cfb345afb1d9719542e832134f2ad51f"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "ccdcb8ae6018169ed497668dc4697169cfb345afb1d9719542e832134f2ad51f"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": null,
+      "optimization_baseline": "999903c",
+      "display_layout": "result-only",
+      "render_input_label": "cloud",
+      "displayed_input_sha256": "ccdcb8ae6018169ed497668dc4697169cfb345afb1d9719542e832134f2ad51f",
+      "render_preview_sha256": "bc5385f6cd863ebeefc641148823e60f36141c9ac3ec60cd8b503add3d1494dc",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/flower.png",
+      "example": "flower",
+      "sha256": "75d7bb068258a1fd07e817675ff7e70ee9516937062ee4500f0bc5d9ee7349e9",
+      "bytes": 140201,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "eb6b4c2ae6867282771a2eabb5e993c22989b585f59c5cf7489fbf309ffd5a1c",
+      "owner_sha256": "30467733fa2769235b2beca05027cb632fb8e7a3120e9e9c98542d4cd900eab0",
+      "source_sha256": {
+        "run_tnst_example.py": "afd42a34ab9289d466379a5bcd1d93783af9c75ad3fc4b01454595e0f4658e9b",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "0845db6032416d072cfb7b63f79c7f361a36b036878496576f4340010b5b3c22",
+        "tnst_example_specs.py": "da8123cd8459cb245af5d0b5dd31699db604998423bd4a64d41372b2115343ca",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "256319db943f0f61b3927b3b0319c8e76811b37e86cf2b03612a876e31ba18a7",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "7f2967deba0854c51d65de0a9098cc35ea805bd97ff016dc8b19eabd10e2f61a",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "7a6c36c16352343259593c3135bfeb4d1b12a8f729dca9935712409f90bf1ef6",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "b3f58211d35a9a95d80311f19ac7c4f4d4eccd93e7b7c005bf99c5635c01ff8d",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "ae5dd253576e2f702801e4a1cbadc4c98f71ea03a9170796f0bb4796c74f94c8",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "271bd4905169c5cd93bf6e50f2bd1f5eae5cf9d4d5d26902ae4a11179b331202",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 165.0856475830078,
+          "final_loss": -122.17035675048828,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "abd0e2293438337082fee2e27d8e27b4bef536f80aa7b1ebe825270b7017d19d"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "abd0e2293438337082fee2e27d8e27b4bef536f80aa7b1ebe825270b7017d19d"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": null,
+      "optimization_baseline": "999903c",
+      "display_layout": "result-only",
+      "render_input_label": "flower",
+      "displayed_input_sha256": "abd0e2293438337082fee2e27d8e27b4bef536f80aa7b1ebe825270b7017d19d",
+      "render_preview_sha256": "1eae7b4b4c6434b0eccfb31ea87e0664f45e83aa02807f34317593f22539a363",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/fluffy.png",
+      "example": "fluffy",
+      "sha256": "a0fc6c1b25a551f43431de3392d59b5cc430a415d5c6251edbde194bad1833f2",
+      "bytes": 136346,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "bd552bd3d1d140d29ecc86d1c4272b15e37859b6d4f1b7c1174bdfdb9e993e1c",
+      "owner_sha256": "8105bdfcb6de7fec94cf2e8d87c87eae2ff220c7a379d8bca988a4cbc9d061f2",
+      "source_sha256": {
+        "run_tnst_example.py": "afd42a34ab9289d466379a5bcd1d93783af9c75ad3fc4b01454595e0f4658e9b",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "0845db6032416d072cfb7b63f79c7f361a36b036878496576f4340010b5b3c22",
+        "tnst_example_specs.py": "da8123cd8459cb245af5d0b5dd31699db604998423bd4a64d41372b2115343ca",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "256319db943f0f61b3927b3b0319c8e76811b37e86cf2b03612a876e31ba18a7",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "7f2967deba0854c51d65de0a9098cc35ea805bd97ff016dc8b19eabd10e2f61a",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "7a6c36c16352343259593c3135bfeb4d1b12a8f729dca9935712409f90bf1ef6",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "b3f58211d35a9a95d80311f19ac7c4f4d4eccd93e7b7c005bf99c5635c01ff8d",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "ae5dd253576e2f702801e4a1cbadc4c98f71ea03a9170796f0bb4796c74f94c8",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "271bd4905169c5cd93bf6e50f2bd1f5eae5cf9d4d5d26902ae4a11179b331202",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 60.36381149291992,
+          "final_loss": -138.148681640625,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "88c8df10dc6a0d07f8f0748414198508a2025a7495eae68050173c05718cf949"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "88c8df10dc6a0d07f8f0748414198508a2025a7495eae68050173c05718cf949"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": null,
+      "optimization_baseline": "999903c",
+      "display_layout": "result-only",
+      "render_input_label": "fluffy",
+      "displayed_input_sha256": "88c8df10dc6a0d07f8f0748414198508a2025a7495eae68050173c05718cf949",
+      "render_preview_sha256": "03a44e3aabdc15f95133de00c203f102c12eb16162b7a961b4da90c6dc94354f",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/ribbon.png",
+      "example": "ribbon",
+      "sha256": "6a869f93da214c7d5f83072e3011b44da9d3cfba4b0e3f3d415ed09084446f5e",
+      "bytes": 137726,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "30dd1ebf558d52bbcfbe0b00a3fc00e4757d8498c8d09f06144499432d458dc9",
+      "owner_sha256": "58a9a8e45033459bd8d5f386f9b8e392b67761c9da751d6e3324c8f10bdc24e7",
+      "source_sha256": {
+        "run_tnst_example.py": "afd42a34ab9289d466379a5bcd1d93783af9c75ad3fc4b01454595e0f4658e9b",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "0845db6032416d072cfb7b63f79c7f361a36b036878496576f4340010b5b3c22",
+        "tnst_example_specs.py": "da8123cd8459cb245af5d0b5dd31699db604998423bd4a64d41372b2115343ca",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "256319db943f0f61b3927b3b0319c8e76811b37e86cf2b03612a876e31ba18a7",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "7f2967deba0854c51d65de0a9098cc35ea805bd97ff016dc8b19eabd10e2f61a",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "7a6c36c16352343259593c3135bfeb4d1b12a8f729dca9935712409f90bf1ef6",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "b3f58211d35a9a95d80311f19ac7c4f4d4eccd93e7b7c005bf99c5635c01ff8d",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "ae5dd253576e2f702801e4a1cbadc4c98f71ea03a9170796f0bb4796c74f94c8",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "271bd4905169c5cd93bf6e50f2bd1f5eae5cf9d4d5d26902ae4a11179b331202",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 50.28644943237305,
+          "final_loss": -90.66056060791016,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "400057914fedf3ba1b33adc8bc4cb40ab5bd5ba87d7b25afa446c4fda634f3cb"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "400057914fedf3ba1b33adc8bc4cb40ab5bd5ba87d7b25afa446c4fda634f3cb"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": null,
+      "optimization_baseline": "999903c",
+      "display_layout": "result-only",
+      "render_input_label": "ribbon",
+      "displayed_input_sha256": "400057914fedf3ba1b33adc8bc4cb40ab5bd5ba87d7b25afa446c4fda634f3cb",
+      "render_preview_sha256": "c8a0af4f27370f749ded3bf9db2b3a8aeac94f05d95c521a9094b1fe5067d2c9",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/fire.png",
+      "example": "fire",
+      "sha256": "ab99f3395f691fe777b7cf398b9920ff7dc7d678b18a3f6780c4ae1cca13dc22",
+      "bytes": 140104,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "52327834a4569b18fb9834e013b56ffc2964d313bf7b33def3c3b3632cb14424",
+      "owner_sha256": "84f753b73fdc0779220813c63472d2118cd8fc4165ed1291c8d3e84939b109f9",
+      "source_sha256": {
+        "run_tnst_example.py": "1e860a9bd1b8e1ec940052e9489699752edd6364b72bfd92deae08e761155585",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "85d381aeff969fed05bf2d82455503bde3ad183040ddf69b27b76fb19f578bf3",
+        "tnst_example_specs.py": "6d2e0e562bccb5f797d9cfe4ca5838bfa79f824dbfb8c9cee1393f2c676178a6",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "f4306831887881e184b5186ee8758b74cb02ad4fc58c5ef1bf63d1fe3e20ee6c",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "6c6e03a8f251ab0944645a249e14a25cd5f4e6c9cb02518aa2a7339570b829f9",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "ee1b7747f8d5178ea06dc3ed7999732b549d6021ec95654f77cac42019916a49",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "0ace47a32f4335256616bb2b42f3cc3ed4b97dc629efac2f574585cd2989852c",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "b206236422883b5cec26fc18a910366c4d0c91bcf47dd48e15f7b5f2966e649f",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "ff74357b7c960f3111fa546403cb3c839ababb8a2e4865c26bc4db5bf81c624c",
+        "style_assets.py": "38fc11216116c1f939e5de7b225bfee018f907ceb47d2e5157a2f22f66815cb4",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 0.3875004053115845,
+          "final_loss": 0.1988530457019806,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "ae71b326a8811431f54ba3efa207cc5805ca9b9c0eb03e0dec750de421fccd10"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "ae71b326a8811431f54ba3efa207cc5805ca9b9c0eb03e0dec750de421fccd10"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": {
+        "name": "fire",
+        "filename": "fire.png",
+        "sha256": "650e27b5cc84ed87b7b946d22fe1cb49ce021b510dff4ccf994f7af13f5fca29",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/fire.png",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "optimization_baseline": "original-target-refresh",
+      "display_layout": "result-only",
+      "render_input_label": "fire",
+      "displayed_input_sha256": "ae71b326a8811431f54ba3efa207cc5805ca9b9c0eb03e0dec750de421fccd10",
+      "render_preview_sha256": "bdeb287c63b1a19dec181381c4dab2ff4ee031c658f54bae371ae3b7ea428f86",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/volcano.png",
+      "example": "volcano",
+      "sha256": "b5ed4b53e67d4e3d60a26fa1aa13490c4c980b5caf3b2e6a739a723e8ef8d824",
+      "bytes": 141200,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "421fdf21c5f74ecb4aec86ee0cd3a59ec21ed41f29422aef12663a07aa33324b",
+      "owner_sha256": "5dc6806c82c63dd22301fbd22e25e5c44fee7abc66ef2ba2f189daa78b2b4d6b",
+      "source_sha256": {
+        "run_tnst_example.py": "1e860a9bd1b8e1ec940052e9489699752edd6364b72bfd92deae08e761155585",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "85d381aeff969fed05bf2d82455503bde3ad183040ddf69b27b76fb19f578bf3",
+        "tnst_example_specs.py": "6d2e0e562bccb5f797d9cfe4ca5838bfa79f824dbfb8c9cee1393f2c676178a6",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "f4306831887881e184b5186ee8758b74cb02ad4fc58c5ef1bf63d1fe3e20ee6c",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "6c6e03a8f251ab0944645a249e14a25cd5f4e6c9cb02518aa2a7339570b829f9",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "ee1b7747f8d5178ea06dc3ed7999732b549d6021ec95654f77cac42019916a49",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "0ace47a32f4335256616bb2b42f3cc3ed4b97dc629efac2f574585cd2989852c",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "b206236422883b5cec26fc18a910366c4d0c91bcf47dd48e15f7b5f2966e649f",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "ff74357b7c960f3111fa546403cb3c839ababb8a2e4865c26bc4db5bf81c624c",
+        "style_assets.py": "38fc11216116c1f939e5de7b225bfee018f907ceb47d2e5157a2f22f66815cb4",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 0.5242250561714172,
+          "final_loss": 0.2693420648574829,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "bdeb65c3f52f2b5485f24853f193dbe75814e6126652ad333e5c6d4aa275ec6e"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "bdeb65c3f52f2b5485f24853f193dbe75814e6126652ad333e5c6d4aa275ec6e"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": {
+        "name": "volcano",
+        "filename": "volcano.png",
+        "sha256": "72f2bba37f14d806b536d5c3c3f8bc464d368bcfc72fbd930b615a5599138626",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/volcano.png",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "optimization_baseline": "original-target-refresh",
+      "display_layout": "result-only",
+      "render_input_label": "volcano",
+      "displayed_input_sha256": "bdeb65c3f52f2b5485f24853f193dbe75814e6126652ad333e5c6d4aa275ec6e",
+      "render_preview_sha256": "ec0ad15ecd25b94592ad054253474f4f6131ca8441411a12235d0b8b2fdb9408",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/nude.png",
+      "example": "nude",
+      "sha256": "f0e08e7e9ef48b50cdc558dcae04a14f9f07ba119994a2710b4ed2c9f8e4bba0",
+      "bytes": 140472,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "78c522c95031f98561e43982b1bbc688931fa48caf0208caf293e6513917f166",
+      "owner_sha256": "b8850ed02efaca36b339b55e67cc7e1c1f7383f25692980f9aa9df2b6c52b3f5",
+      "source_sha256": {
+        "run_tnst_example.py": "1e860a9bd1b8e1ec940052e9489699752edd6364b72bfd92deae08e761155585",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "85d381aeff969fed05bf2d82455503bde3ad183040ddf69b27b76fb19f578bf3",
+        "tnst_example_specs.py": "6d2e0e562bccb5f797d9cfe4ca5838bfa79f824dbfb8c9cee1393f2c676178a6",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "f4306831887881e184b5186ee8758b74cb02ad4fc58c5ef1bf63d1fe3e20ee6c",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "6c6e03a8f251ab0944645a249e14a25cd5f4e6c9cb02518aa2a7339570b829f9",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "ee1b7747f8d5178ea06dc3ed7999732b549d6021ec95654f77cac42019916a49",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "0ace47a32f4335256616bb2b42f3cc3ed4b97dc629efac2f574585cd2989852c",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "b206236422883b5cec26fc18a910366c4d0c91bcf47dd48e15f7b5f2966e649f",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "ff74357b7c960f3111fa546403cb3c839ababb8a2e4865c26bc4db5bf81c624c",
+        "style_assets.py": "38fc11216116c1f939e5de7b225bfee018f907ceb47d2e5157a2f22f66815cb4",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 0.215513676404953,
+          "final_loss": 0.1058235689997673,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "1d4781d70f0856bbf0c1356d6c448ff22e5fc8a66f74a48f8caa670f138ddfb4"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "1d4781d70f0856bbf0c1356d6c448ff22e5fc8a66f74a48f8caa670f138ddfb4"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": {
+        "name": "seated-nude",
+        "filename": "seated-nude.jpg",
+        "sha256": "f398757cfb5346842c3bc309ca65d03381b38b1f5f8d7c60abe68a804a405cf1",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/seated-nude.jpg",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "optimization_baseline": "original-target-refresh",
+      "display_layout": "result-only",
+      "render_input_label": "nude",
+      "displayed_input_sha256": "1d4781d70f0856bbf0c1356d6c448ff22e5fc8a66f74a48f8caa670f138ddfb4",
+      "render_preview_sha256": "3c8fbe13ad44f70cc5f6364f5e3f890156bb7a70f9083ea4687c09ec4cabed11",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/starry.png",
+      "example": "starry",
+      "sha256": "1ed987b8f0db3c037ddc543a51f1267a62afba4aa3576f6d8e9afa593c1c7777",
+      "bytes": 142819,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "f634dc0f94a49aa094cd05b4290e0a1f66819d7d82faa5404176d8cb09cac4c1",
+      "owner_sha256": "3d878bd3854776ffa25fe5d3efcfbae66cfa542c8236a9a58473551909098b35",
+      "source_sha256": {
+        "run_tnst_example.py": "1e860a9bd1b8e1ec940052e9489699752edd6364b72bfd92deae08e761155585",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "85d381aeff969fed05bf2d82455503bde3ad183040ddf69b27b76fb19f578bf3",
+        "tnst_example_specs.py": "6d2e0e562bccb5f797d9cfe4ca5838bfa79f824dbfb8c9cee1393f2c676178a6",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "f4306831887881e184b5186ee8758b74cb02ad4fc58c5ef1bf63d1fe3e20ee6c",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "6c6e03a8f251ab0944645a249e14a25cd5f4e6c9cb02518aa2a7339570b829f9",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "ee1b7747f8d5178ea06dc3ed7999732b549d6021ec95654f77cac42019916a49",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "0ace47a32f4335256616bb2b42f3cc3ed4b97dc629efac2f574585cd2989852c",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "b206236422883b5cec26fc18a910366c4d0c91bcf47dd48e15f7b5f2966e649f",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "ff74357b7c960f3111fa546403cb3c839ababb8a2e4865c26bc4db5bf81c624c",
+        "style_assets.py": "38fc11216116c1f939e5de7b225bfee018f907ceb47d2e5157a2f22f66815cb4",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 0.762656033039093,
+          "final_loss": 0.3115168511867523,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "c2835190fd6ad4fc06d813eaadeec3165d8304bd27780cf71c46800ad132d7e7"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "c2835190fd6ad4fc06d813eaadeec3165d8304bd27780cf71c46800ad132d7e7"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": {
+        "name": "starry",
+        "filename": "starry.jpg",
+        "sha256": "bd7efa364a0bc3ffcd10abb27d4aaffe97cda3bc4e40011a971202c7febe04c4",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/starry.jpg",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "optimization_baseline": "original-target-refresh",
+      "display_layout": "result-only",
+      "render_input_label": "starry",
+      "displayed_input_sha256": "c2835190fd6ad4fc06d813eaadeec3165d8304bd27780cf71c46800ad132d7e7",
+      "render_preview_sha256": "f859fcfd0566e6892d503eb52ffadc66e7b40087fe9028924b6c043bf3172d8e",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/stroke.png",
+      "example": "stroke",
+      "sha256": "8a0eae489a2f3154d10e96af58c56a4d5a6bc8a6f76ae77641a0754b47307d47",
+      "bytes": 142330,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "fd49c6ad342d27778042208025ce7b29f0c572c317475555d23285baadd3d536",
+      "owner_sha256": "0793528e644739628ffae1a3b4cdfb6ac86aa1c2f603b7d3edb610473c18eb49",
+      "source_sha256": {
+        "run_tnst_example.py": "1e860a9bd1b8e1ec940052e9489699752edd6364b72bfd92deae08e761155585",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "85d381aeff969fed05bf2d82455503bde3ad183040ddf69b27b76fb19f578bf3",
+        "tnst_example_specs.py": "6d2e0e562bccb5f797d9cfe4ca5838bfa79f824dbfb8c9cee1393f2c676178a6",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "f4306831887881e184b5186ee8758b74cb02ad4fc58c5ef1bf63d1fe3e20ee6c",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "6c6e03a8f251ab0944645a249e14a25cd5f4e6c9cb02518aa2a7339570b829f9",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "ee1b7747f8d5178ea06dc3ed7999732b549d6021ec95654f77cac42019916a49",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "0ace47a32f4335256616bb2b42f3cc3ed4b97dc629efac2f574585cd2989852c",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "b206236422883b5cec26fc18a910366c4d0c91bcf47dd48e15f7b5f2966e649f",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "ff74357b7c960f3111fa546403cb3c839ababb8a2e4865c26bc4db5bf81c624c",
+        "style_assets.py": "38fc11216116c1f939e5de7b225bfee018f907ceb47d2e5157a2f22f66815cb4",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 1.0668503046035767,
+          "final_loss": 0.5478568077087402,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "41812cbf2f89ed72b244c850df7ec9f0ebf86673fc8a1b5393a162198cd66892"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "41812cbf2f89ed72b244c850df7ec9f0ebf86673fc8a1b5393a162198cd66892"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": {
+        "name": "blue_strokes",
+        "filename": "blue_strokes.jpg",
+        "sha256": "4f19cf514fef7e2dce5d357b9a65414de12c03ed4c219fe4a41d653d3b9b509a",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/blue_strokes.jpg",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "optimization_baseline": "original-target-refresh",
+      "display_layout": "result-only",
+      "render_input_label": "stroke",
+      "displayed_input_sha256": "41812cbf2f89ed72b244c850df7ec9f0ebf86673fc8a1b5393a162198cd66892",
+      "render_preview_sha256": "7d2c9cb19a21792f7a9305875055ec7d8d671819301bb9b20079bddb7b2a17f4",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/spiral.png",
+      "example": "spiral",
+      "sha256": "871039b4e58e739836ee9b50d771c1e6d3bcff74fa7779c7b65d884d8ccec1cb",
+      "bytes": 137561,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "58493c8a87475f59cc1d2694866e2f57de6f1eb475f0c1ca9b9e7efd0933524b",
+      "owner_sha256": "e25c95d0944351b51693ffb500212d1635658d9ac4b0425aa363fe61c1d5a35c",
+      "source_sha256": {
+        "run_tnst_example.py": "1e860a9bd1b8e1ec940052e9489699752edd6364b72bfd92deae08e761155585",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "85d381aeff969fed05bf2d82455503bde3ad183040ddf69b27b76fb19f578bf3",
+        "tnst_example_specs.py": "6d2e0e562bccb5f797d9cfe4ca5838bfa79f824dbfb8c9cee1393f2c676178a6",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "f4306831887881e184b5186ee8758b74cb02ad4fc58c5ef1bf63d1fe3e20ee6c",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "6c6e03a8f251ab0944645a249e14a25cd5f4e6c9cb02518aa2a7339570b829f9",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "ee1b7747f8d5178ea06dc3ed7999732b549d6021ec95654f77cac42019916a49",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "0ace47a32f4335256616bb2b42f3cc3ed4b97dc629efac2f574585cd2989852c",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "b206236422883b5cec26fc18a910366c4d0c91bcf47dd48e15f7b5f2966e649f",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "ff74357b7c960f3111fa546403cb3c839ababb8a2e4865c26bc4db5bf81c624c",
+        "style_assets.py": "38fc11216116c1f939e5de7b225bfee018f907ceb47d2e5157a2f22f66815cb4",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 3.745049476623535,
+          "final_loss": 2.165393114089966,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "56a19466af0d1ca31feb48dce0e66cce79a8ec984ea6f2573a6a0ca27dec412d"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "56a19466af0d1ca31feb48dce0e66cce79a8ec984ea6f2573a6a0ca27dec412d"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": {
+        "name": "pattern1",
+        "filename": "pattern1.png",
+        "sha256": "5651124468a1113b2366af8c4b9d029570f4344ce4c093f1798de8d7a4f1686d",
+        "url": "https://raw.githubusercontent.com/byungsook/neural-flow-style/b07735e8c51fb92918969143cdf94f86ae374626/data/image/pattern1.png",
+        "kind": "historical-image",
+        "revision": "b07735e8c51fb92918969143cdf94f86ae374626"
+      },
+      "optimization_baseline": "original-target-refresh",
+      "display_layout": "result-only",
+      "render_input_label": "spiral",
+      "displayed_input_sha256": "56a19466af0d1ca31feb48dce0e66cce79a8ec984ea6f2573a6a0ca27dec412d",
+      "render_preview_sha256": "e9875e4e0bd26a86ae1d1753ee94a1118ee5f0c7f81d066e109ae2414ffff08e",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/net-a0-01.png",
+      "example": "net_a0.01",
+      "sha256": "00528ed019987109ed17e863460e62287e68835a20f2e1973bee8c23d5a0d17b",
+      "bytes": 141721,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "7291acfef80e9e5f0433475771d9d8cc123a60d3bb6186d98a94e14f397477ea",
+      "owner_sha256": "b340a4b13de502c236185403a098ac8308b1c46b14e45128b5e368092d51684c",
+      "source_sha256": {
+        "run_tnst_example.py": "afd42a34ab9289d466379a5bcd1d93783af9c75ad3fc4b01454595e0f4658e9b",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "0845db6032416d072cfb7b63f79c7f361a36b036878496576f4340010b5b3c22",
+        "tnst_example_specs.py": "da8123cd8459cb245af5d0b5dd31699db604998423bd4a64d41372b2115343ca",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "256319db943f0f61b3927b3b0319c8e76811b37e86cf2b03612a876e31ba18a7",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "7f2967deba0854c51d65de0a9098cc35ea805bd97ff016dc8b19eabd10e2f61a",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "7a6c36c16352343259593c3135bfeb4d1b12a8f729dca9935712409f90bf1ef6",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "b3f58211d35a9a95d80311f19ac7c4f4d4eccd93e7b7c005bf99c5635c01ff8d",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "ae5dd253576e2f702801e4a1cbadc4c98f71ea03a9170796f0bb4796c74f94c8",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "271bd4905169c5cd93bf6e50f2bd1f5eae5cf9d4d5d26902ae4a11179b331202",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 62.42448043823242,
+          "final_loss": -7.024970531463623,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "6e5449c09db3f951094462d02c89a3d607c911ae14b0a2a17a952fc3849b4e37"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "6e5449c09db3f951094462d02c89a3d607c911ae14b0a2a17a952fc3849b4e37"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": null,
+      "optimization_baseline": "999903c",
+      "display_layout": "result-only",
+      "render_input_label": "net-a0-01",
+      "displayed_input_sha256": "6e5449c09db3f951094462d02c89a3d607c911ae14b0a2a17a952fc3849b4e37",
+      "render_preview_sha256": "5214ba6008b9b78453f4c2cb75d20e64a16fc342d2e64243126a1f691769effc",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/net-a1.png",
+      "example": "net_a1",
+      "sha256": "856e6a0893e9199982f7d7fa782e304cb358a308237f69b8e67462bc2f26c8cb",
+      "bytes": 135634,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "da3529f7cf5f1f7fdd1f7a0f5dd0adddf540bd1d625d354ec1448abeb255aa23",
+      "owner_sha256": "e4ee79ded51a69a4cf8031d168d2cc62a2738c13e5f5b4c61cec583f8cc1489a",
+      "source_sha256": {
+        "run_tnst_example.py": "afd42a34ab9289d466379a5bcd1d93783af9c75ad3fc4b01454595e0f4658e9b",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "0845db6032416d072cfb7b63f79c7f361a36b036878496576f4340010b5b3c22",
+        "tnst_example_specs.py": "da8123cd8459cb245af5d0b5dd31699db604998423bd4a64d41372b2115343ca",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "256319db943f0f61b3927b3b0319c8e76811b37e86cf2b03612a876e31ba18a7",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "7f2967deba0854c51d65de0a9098cc35ea805bd97ff016dc8b19eabd10e2f61a",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "7a6c36c16352343259593c3135bfeb4d1b12a8f729dca9935712409f90bf1ef6",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "b3f58211d35a9a95d80311f19ac7c4f4d4eccd93e7b7c005bf99c5635c01ff8d",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "ae5dd253576e2f702801e4a1cbadc4c98f71ea03a9170796f0bb4796c74f94c8",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "271bd4905169c5cd93bf6e50f2bd1f5eae5cf9d4d5d26902ae4a11179b331202",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 57.71959686279297,
+          "final_loss": 1.44822359085083,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "439719a92ba016fe419b6e60b6ebb3805c04f8394aae935a3bd58b76cd9c9b8f"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "439719a92ba016fe419b6e60b6ebb3805c04f8394aae935a3bd58b76cd9c9b8f"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": null,
+      "optimization_baseline": "999903c",
+      "display_layout": "result-only",
+      "render_input_label": "net-a1",
+      "displayed_input_sha256": "439719a92ba016fe419b6e60b6ebb3805c04f8394aae935a3bd58b76cd9c9b8f",
+      "render_preview_sha256": "cb22fe17c40636878ab5f7a01b27023d3f5c6c2fbf1d41d7309f2e794c11be0d",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/net-str.png",
+      "example": "net_str",
+      "sha256": "6333f1019e0e54d9c730cb8530cfecfdee43ca7a51f57779209f362f94ccae86",
+      "bytes": 143678,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "203fac212e2e4d518d0e9ff4381374d620b4acceca9f2ac4ff402a8f6b9e1ef4",
+      "owner_sha256": "bfa469f6cf3c371107d77bf9fc49cf554a2fcdf20a27ff1bafc5b202ddf7df43",
+      "source_sha256": {
+        "run_tnst_example.py": "afd42a34ab9289d466379a5bcd1d93783af9c75ad3fc4b01454595e0f4658e9b",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "0845db6032416d072cfb7b63f79c7f361a36b036878496576f4340010b5b3c22",
+        "tnst_example_specs.py": "da8123cd8459cb245af5d0b5dd31699db604998423bd4a64d41372b2115343ca",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "256319db943f0f61b3927b3b0319c8e76811b37e86cf2b03612a876e31ba18a7",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "7f2967deba0854c51d65de0a9098cc35ea805bd97ff016dc8b19eabd10e2f61a",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "7a6c36c16352343259593c3135bfeb4d1b12a8f729dca9935712409f90bf1ef6",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "b3f58211d35a9a95d80311f19ac7c4f4d4eccd93e7b7c005bf99c5635c01ff8d",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "ae5dd253576e2f702801e4a1cbadc4c98f71ea03a9170796f0bb4796c74f94c8",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "271bd4905169c5cd93bf6e50f2bd1f5eae5cf9d4d5d26902ae4a11179b331202",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 68.13931274414062,
+          "final_loss": 10.586773872375488,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "841f8eed0b97f9d88bca7354e4889582782b7d543b45573f0d811b4db092b7a3"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "841f8eed0b97f9d88bca7354e4889582782b7d543b45573f0d811b4db092b7a3"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": null,
+      "optimization_baseline": "999903c",
+      "display_layout": "result-only",
+      "render_input_label": "net-str",
+      "displayed_input_sha256": "841f8eed0b97f9d88bca7354e4889582782b7d543b45573f0d811b4db092b7a3",
+      "render_preview_sha256": "be4cb3b23ddb28cd0f43cec49011748b4444786fcaaa72211d9fb56210c8a266",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/net-right.png",
+      "example": "net_right",
+      "sha256": "dd29bc8c276cca51780a24f436968d73d4e721f99e7c6afa01250a8b2b317135",
+      "bytes": 135843,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "8f2cbb4d0b6f893a002eb3b1a886b0c0eb5a5755d066651e7d88b63ec01e31e2",
+      "owner_sha256": "2ba85c532044f538df0605a3ddaa381c5cdd916d2a4624fb18444c3834203ec6",
+      "source_sha256": {
+        "run_tnst_example.py": "afd42a34ab9289d466379a5bcd1d93783af9c75ad3fc4b01454595e0f4658e9b",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "0845db6032416d072cfb7b63f79c7f361a36b036878496576f4340010b5b3c22",
+        "tnst_example_specs.py": "da8123cd8459cb245af5d0b5dd31699db604998423bd4a64d41372b2115343ca",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "256319db943f0f61b3927b3b0319c8e76811b37e86cf2b03612a876e31ba18a7",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "7f2967deba0854c51d65de0a9098cc35ea805bd97ff016dc8b19eabd10e2f61a",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "7a6c36c16352343259593c3135bfeb4d1b12a8f729dca9935712409f90bf1ef6",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "b3f58211d35a9a95d80311f19ac7c4f4d4eccd93e7b7c005bf99c5635c01ff8d",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "ae5dd253576e2f702801e4a1cbadc4c98f71ea03a9170796f0bb4796c74f94c8",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "271bd4905169c5cd93bf6e50f2bd1f5eae5cf9d4d5d26902ae4a11179b331202",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 53.0611572265625,
+          "final_loss": 18.406219482421875,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "3e9ab02d04193c96bf05ef9a6c89e479126c7d0489aa0b08e6aa02111d1ff5e0"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "3e9ab02d04193c96bf05ef9a6c89e479126c7d0489aa0b08e6aa02111d1ff5e0"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": null,
+      "optimization_baseline": "999903c",
+      "display_layout": "result-only",
+      "render_input_label": "net-right",
+      "displayed_input_sha256": "3e9ab02d04193c96bf05ef9a6c89e479126c7d0489aa0b08e6aa02111d1ff5e0",
+      "render_preview_sha256": "93ab6fcd8fb5c5dd0f9b7ba0bda3e14e56667338122f92a40892ef97b856b0d4",
+      "display_pixel_readback_passed": true
+    },
+    {
+      "file": "tnst-gallery/net-top.png",
+      "example": "net_top",
+      "sha256": "34ab3bfdcb84b237abe56c9affc654df5ad9e30296874e2174a85325ba357310",
+      "bytes": 136163,
+      "display_size": [
+        320,
+        480
+      ],
+      "frame": 70,
+      "native_grid_xyz": [
+        200,
+        300,
+        200
+      ],
+      "optimizer": "Torch",
+      "profile": "torch-port-geometry-precision-v1",
+      "numerical_report_sha256": "de871ee2e1e512c6dea0d0922446aa868e3f13a7b0b11090599d9b6d4de39784",
+      "owner_sha256": "b5ccfa7232affa7ae4a91f1ac338e7e17d0492f0ac290d41edf2960530d2c899",
+      "source_sha256": {
+        "run_tnst_example.py": "afd42a34ab9289d466379a5bcd1d93783af9c75ad3fc4b01454595e0f4658e9b",
+        "tnst_example_ops.py": "f497ba77ce9155b832a9be223a5c52f6a828ee786f6e3227b3801f2a1e098caa",
+        "tnst_source_cache.py": "0845db6032416d072cfb7b63f79c7f361a36b036878496576f4340010b5b3c22",
+        "tnst_example_specs.py": "da8123cd8459cb245af5d0b5dd31699db604998423bd4a64d41372b2115343ca",
+        "tnst_inception.py": "cb01e9021462931fcce864bb27f5316bf07647785845b0424068ee7a01716283",
+        "export_tnst_inception.py": "df8b4bb33ac666228c97b4063a2fe0785fdce4bcd59353c2315e1418eb0a18c8",
+        "tnst_graphdef.py": "61125e12175593e6cc169e620811628bdd7e6fe3749d99d21cc9efbfa88ed182",
+        "tnst_checkpoint.py": "256319db943f0f61b3927b3b0319c8e76811b37e86cf2b03612a876e31ba18a7",
+        "baseline_ops.py": "587426cea1db079a0ad715a52553ad24f45c31376845d1afefaa5f438f37ac0b",
+        "tnst_ops.py": "6f2cfe7c3265751d9e4e9fac5d48ddc8d44c13336eca55c99b51adc6fe1ee210",
+        "baseline_features.py": "68006d8e86763663b419d43686bacad1752d21f2b8f4a4b04ba792c709d0d240",
+        "check_tnst_transport.py": "7f2967deba0854c51d65de0a9098cc35ea805bd97ff016dc8b19eabd10e2f61a",
+        "tnst_source_provenance.py": "7241806a59afb211f1415e491c635924a8c2d023c9cdbd2b253b9e7188a7d8df",
+        "generate_tnst_source.py": "d589bcee4e3ec6c791ba462df9dfdf8f8d0c7c913002a97427c893a122839ccf",
+        "setup_tnst_source.py": "3c4cd58eb0d0ab46ece9fb51d4f48728548a3cbd4f5cab640ccc42ac3dc55be1",
+        "tnst_profiles.py": "7a6c36c16352343259593c3135bfeb4d1b12a8f729dca9935712409f90bf1ef6",
+        "tnst_public_normalize.py": "7e555b86b3542191be0ce5b259826789ff4e5ccb6ee7af402f0faf3a788ea9ec",
+        "tnst_public_smooth.py": "b3f58211d35a9a95d80311f19ac7c4f4d4eccd93e7b7c005bf99c5635c01ff8d",
+        "tnst_public_temporal.py": "ba1c147595f316f538cf77a019f45e2ec99936941fb1e3572e8d891ab639ea96",
+        "tnst_public_transport.py": "ecbc8aeb262514b01286699c76823312e7f8d93124cd926296bcc93043a0b40c",
+        "tnst_public_resize.py": "3c31efcddd14b3b3daebd7af4e00dd5ae5014fd991bf081b8847eb0b83bfb623",
+        "tnst_public_camera.py": "c29bd1bb563f686e5ba3100596963d6b3fd74347e0c5b0f515584b23fb34bfef",
+        "tnst_geometry_precision.py": "d026cbcab9ae2c7fcfd2aae63682e7d38e1af7d47f2fc0ad02098a999f640671",
+        "paths.py": "ae5dd253576e2f702801e4a1cbadc4c98f71ea03a9170796f0bb4796c74f94c8",
+        "resources.py": "81c635df08f5343d00a4d72f4a09b4f13f0f480a6df405fc7eb34467d66b937f",
+        "styles.py": "271bd4905169c5cd93bf6e50f2bd1f5eae5cf9d4d5d26902ae4a11179b331202",
+        "catalog": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a"
+      },
+      "evaluation": [
+        {
+          "frame": 70,
+          "initial_loss": 53.75627899169922,
+          "final_loss": -18.498929977416992,
+          "improved": true,
+          "path": "frame-070.npz",
+          "sha256": "63ce6a189a9b79a80ff637cbae023f39d79e684019e5675cb0fcd85e3ac9a9ff"
+        }
+      ],
+      "input_sha256": [
+        "7f5e9fed1ee25996b53f37b30af16258919ee79c7f73dd15a30587860b230b8b",
+        "63ce6a189a9b79a80ff637cbae023f39d79e684019e5675cb0fcd85e3ac9a9ff"
+      ],
+      "density_exr_png_readback_passed": true,
+      "style_target": null,
+      "optimization_baseline": "999903c",
+      "display_layout": "result-only",
+      "render_input_label": "net-top",
+      "displayed_input_sha256": "63ce6a189a9b79a80ff637cbae023f39d79e684019e5675cb0fcd85e3ac9a9ff",
+      "render_preview_sha256": "4361ea58d391b7410c46141d32f8483a5e677b25bed0a423fd611707898f6824",
+      "display_pixel_readback_passed": true
+    }
+  ],
+  "display_layout": "result-only",
+  "scene_resource": "configs/smoke-front-volume-v1.json",
+  "render_owner_sha256": "bf64470b032fc92dead4624c0c25c3a6f213e98ef2d1eb2f83086952ba51a5bf",
+  "renderer_source_sha256": "702ae32d52da369a0414a0ec43dbac3f551c008a8b0cf2eeb523cb2e375ff1c1",
+  "shared_density_majorant": 3.1355171084403994,
+  "camera": {
+    "projection": "orthographic",
+    "origin": [
+      0.5,
+      0.75,
+      3.25
+    ],
+    "target": [
+      0.5,
+      0.75,
+      0.5
+    ],
+    "up": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "half_width": 0.56
+  },
+  "camera_policy": "One shared front orthographic camera, native 2:3 aspect, lights, medium, exposure and sampling settings for TNST and LNST",
+  "shared_simulation_manifest": "smoke-comparison-manifest.json",
+  "shared_simulation_manifest_sha256": "1c71dac62d796d8b9137e6b9b436d1e2459a5f281a7df472a55e9d0ac4a00de6"
+}

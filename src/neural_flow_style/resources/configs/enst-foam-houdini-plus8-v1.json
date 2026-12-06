@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "name": "Full native Houdini plume, matched Foam studio, +8 degrees",
+  "reference": {
+    "title": "Efficient Neural Style Transfer for Volumetric Simulations",
+    "year": 2022,
+    "figure": 11,
+    "url": "https://studios.disneyresearch.com/2022/11/30/efficient-neural-style-transfer-for-volumetric-simulations/",
+    "scope": "Local studio lighting for comparison with the feed-forward Foam example in Figure 11. The +8-degree camera is registered to the native VfxDB Houdini plume."
+  },
+  "extent_xyz": [
+    1.8464912280701753,
+    1.5,
+    1.3421052631578947
+  ],
+  "camera": {
+    "projection": "orthographic",
+    "target": [
+      0.9232456140350876,
+      0.75,
+      0.6710526315789473
+    ],
+    "origin": [
+      1.3059716416752676,
+      0.75,
+      3.394289820618266
+    ],
+    "up": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "half_width": 1.1776315789473684
+  },
+  "medium": {
+    "extinction_scale": 12.468750000000002,
+    "albedo": 0.94,
+    "hg": 0.25
+  },
+  "environment_rgb": [
+    0.018,
+    0.018,
+    0.022
+  ],
+  "lights": [
+    {
+      "name": "cyan_key",
+      "origin": [
+        -0.17675438596491233,
+        0.45,
+        1.4710526315789474
+      ],
+      "target": [
+        0.8232456140350877,
+        0.6,
+        0.6710526315789473
+      ],
+      "half_size": [
+        0.4,
+        0.7
+      ],
+      "radiance_rgb": [
+        1.0,
+        11.0,
+        24.0
+      ]
+    },
+    {
+      "name": "rose_rim",
+      "origin": [
+        2.2232456140350876,
+        1.6,
+        0.07105263157894734
+      ],
+      "target": [
+        1.0232456140350876,
+        0.7,
+        0.6710526315789473
+      ],
+      "half_size": [
+        0.6,
+        0.85
+      ],
+      "radiance_rgb": [
+        10.0,
+        2.6,
+        5.5
+      ]
+    },
+    {
+      "name": "soft_fill",
+      "origin": [
+        0.9232456140350876,
+        2.3,
+        2.6710526315789473
+      ],
+      "target": [
+        0.9232456140350876,
+        0.6,
+        0.6710526315789473
+      ],
+      "half_size": [
+        1.0,
+        0.6
+      ],
+      "radiance_rgb": [
+        1.6,
+        1.6,
+        1.9
+      ]
+    }
+  ],
+  "integrator": {
+    "type": "volpath",
+    "max_depth": 64,
+    "rr_depth": 5
+  },
+  "exposure_ev": -0.3,
+  "seed": 154000000,
+  "presets": {
+    "preview": {
+      "width": 179,
+      "height": 188,
+      "spp": 256,
+      "batch_spp": 16
+    },
+    "production": {
+      "width": 716,
+      "height": 752,
+      "spp": 2048,
+      "batch_spp": 16
+    },
+    "highres": {
+      "width": 1074,
+      "height": 1128,
+      "spp": 4096,
+      "batch_spp": 16
+    }
+  }
+}

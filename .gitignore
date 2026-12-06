@@ -1,5 +1,32 @@
-__pycache__
-.vscode
-data
-log
-venv
+# Local reference repositories may contain private source and history.
+/references/
+
+# Credentials and local configuration.
+.env
+.env.*
+!.env.example
+
+# Generated artifacts and environments.
+work/
+outputs/
+/.pi/
+.venv/
+.venv-*/
+venv/
+# Keep model weights and native simulation/render payloads out of Git.
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bgeo
+*.vdb
+*.exr
+__pycache__/
+*.pyc
+
+# Private agent continuity and package build products.
+/HANDOFF.md
+/CLAUDE.local.md
+/dist/
+*.egg-info/
+.ruff_cache/

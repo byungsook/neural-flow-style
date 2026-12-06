@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "name": "tnst-teaser-production-v1",
+  "extent_xyz": [1.0, 1.5, 1.0],
+  "camera": {
+    "origin": [0.5, 0.75, 3.2],
+    "target": [0.5, 0.75, 0.5],
+    "up": [0.0, 1.0, 0.0],
+    "fov_x": 30.0
+  },
+  "medium": {"extinction_scale": 5.0, "albedo": 0.85, "hg": 0.2},
+  "environment_rgb": [0.002, 0.002, 0.002],
+  "lights": [
+    {"name": "key", "origin": [-1.0, 2.1, 2.0], "target": [0.5, 0.75, 0.5], "half_size": [0.8, 0.8], "radiance_rgb": [12.0, 8.64, 5.4]},
+    {"name": "rim", "origin": [2.8, 1.4, -0.3], "target": [0.5, 0.75, 0.5], "half_size": [0.7, 0.9], "radiance_rgb": [3.6, 5.2, 8.0]}
+  ],
+  "integrator": {"type": "volpath", "max_depth": 64, "rr_depth": 5},
+  "exposure_ev": 0.0,
+  "seed": 154000000,
+  "presets": {
+    "preview": {"width": 200, "height": 300, "spp": 128, "batch_spp": 4},
+    "production": {"width": 600, "height": 900, "spp": 2048, "batch_spp": 4}
+  }
+}

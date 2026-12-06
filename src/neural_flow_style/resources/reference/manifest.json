@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source_revision": "b07735e8c51fb92918969143cdf94f86ae374626",
+  "mantaflow_revision": "15eaf4aa72da62e174df6c01f85ccd66fde20acc",
+  "files_sha256": {
+    "reference/scene/smoke_gun.py": "03b3a9c5890e43fd1c841a639101c01f245908d2483157eea9db114fc8f7fb93",
+    "reference/poisson.py": "a8bbb3c3b6d84c3fb97f82ffa8d95a8069429b3b5f04ffb6a0fe6bdac3d3961d",
+    "configs/tnst-examples-v1.json": "e6da8614a5bcbb66acd1186d6603ec80074231217c13271777f833d66fd3ec7a",
+    "licenses/neural-flow-style-MIT.txt": "2a46f3855c30569fa5fed16c5271faaf8c74c0ce693f61473d865a8d015fbdfe",
+    "licenses/scipython-MIT.txt": "8c5c77751e891a6744d57affc39f5d2a29bc7067897b47fbaedba7684bee1fd9"
+  },
+  "sampler_upstream": "https://github.com/scipython/scipython-maths",
+  "sampler_license_revision": "bc4bd5e7f307ccdf0d7e5aef63f925b9c20d3076",
+  "scope": "Bundled source identity; runtime and numerical acceptance are separate."
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "name": "lnst-chocolate-studio-v2",
+  "roughness": 0.055,
+  "curve_radius_fraction": 0.5,
+  "curve_start_z_fraction": -0.5,
+  "front_z_fraction": 4.0,
+  "wall_height_fraction": 4.0,
+  "half_width_fraction": 4.0,
+  "floor_reflectance_rgb": [0.85, 0.85, 0.85],
+  "wall_reflectance_rgb": [0.55, 0.55, 0.55],
+  "environment": {
+    "resolution_hw": [256, 512],
+    "fill": 0.002,
+    "softboxes": [
+      {"direction_xyz": [-0.5, 1.8, 0.1], "half_angle_degrees_xy": [9.0, 6.0], "radiance_rgb": [55.0, 55.0, 55.0]}
+    ]
+  },
+  "area_lights": [
+    {"offset_xyz": [1.0, -0.3, 0.6], "target_fraction_xyz": [0.5, 0.16, 0.5], "half_size_fraction": [0.12, 0.35], "radiance_rgb": [60.0, 40.0, 1.0]}
+  ],
+  "scope": "Selectable final-display adaptation: narrow white overhead softbox, finite yellow right softbox, physical gray-to-white backdrop; original liquid RGB, camera and exact simulation obstacle retained; no gradient qualification or paper equivalence"
+}

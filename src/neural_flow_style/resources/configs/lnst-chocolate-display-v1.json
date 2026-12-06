@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "surface": {
+    "isovalue": 0.075,
+    "smoothing_sigma_zyx_voxels": [2.5, 1.0, 1.0]
+  },
+  "floor_height_fraction": 0.0,
+  "show_simulation_obstacle": true,
+  "obstacle_rgb": [0.32, 0.36, 0.4],
+  "camera": {
+    "offset": [
+      0.0,
+      0.4,
+      2.7
+    ],
+    "target_fraction": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "fov": 32.0
+  },
+  "max_depth": 12,
+  "environment": 0.22,
+  "exposure_ev": 0.0,
+  "glossy": {
+    "roughness": 0.19
+  },
+  "water": {
+    "roughness": 0.025,
+    "absorption": [
+      1.2,
+      0.3,
+      0.08
+    ]
+  },
+  "lights": [
+    {
+      "offset": [
+        -0.7,
+        3.0,
+        0.6
+      ],
+      "size": [
+        0.8,
+        0.4
+      ],
+      "radiance": 8.0
+    },
+    {
+      "offset": [
+        1.0,
+        2.5,
+        -1.0
+      ],
+      "size": [
+        0.5,
+        0.8
+      ],
+      "radiance": 5.0
+    }
+  ],
+  "name": "lnst-chocolate-display-v1",
+  "base_color_rgb": [
+    0.28,
+    0.095,
+    0.035
+  ],
+  "scope": "Final-only opaque chocolate surface display; Gaussian-filtered display copies, shared source/result camera and material, exact simulation obstacle and floor, one exterior vacuum cell closes domain contacts; no optimization gradient qualification"
+}

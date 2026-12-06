@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "name": "user-reviewed-semantic-presentation-v1",
+  "default_extinction": 0.1,
+  "display_extinction": {
+    "square": 0.01,
+    "cloud": 0.01,
+    "flower": 0.01,
+    "fluffy": 0.01,
+    "ribbon": 0.01
+  },
+  "scope": "User-reviewed display-only semantic presentation, not historical generating settings or an optimization change. Net and image styles retain 0.1."
+}

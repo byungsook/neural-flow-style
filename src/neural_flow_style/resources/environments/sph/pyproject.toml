@@ -1,0 +1,9 @@
+[project]
+name = "neural-flow-style-sph-tools"
+version = "2.0.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["pysplishsplash==2.16.1", "numpy==2.4.6"]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]

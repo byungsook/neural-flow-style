@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "camera": {"offset": [2.55, 1.8, 3.15], "target_fraction": [0.5, 0.33, 0.5], "fov": 32.0},
+  "max_depth": 12,
+  "environment": 0.12,
+  "exposure_ev": 0.0,
+  "water": {"roughness": 0.015, "ior": 1.333, "absorption": [1.0, 0.15, 0.04]},
+  "foam": {"reflectance_rgb": [0.9, 0.92, 0.94], "roughness": 0.3, "texture_accel": false},
+  "floor": {"height_fraction": 0.02, "tiles": 16, "color0": [0.24, 0.28, 0.32], "color1": [0.38, 0.42, 0.46]},
+  "lights": [
+    {"offset": [-0.7, 3.0, 0.6], "size": [0.8, 0.4], "radiance": 6.0},
+    {"offset": [1.0, 2.5, -1.0], "size": [0.5, 0.8], "radiance": 3.0}
+  ],
+  "scope": "Fixed refractive liquid with a spatial mixture of water and white rough-plastic surface coverage; no spray, bubbles or coupled whitewater dynamics"
+}
