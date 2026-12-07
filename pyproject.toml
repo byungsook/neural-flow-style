@@ -13,7 +13,7 @@ dependencies = [
   "scipy==1.17.1",
   "pillow==12.3.0",
   "imageio==2.37.0",
-  "setuptools==78.1.0",
+  "setuptools==84.1.0",
 ]
 
 [project.optional-dependencies]
@@ -63,7 +63,7 @@ constraint-dependencies = [
   "nvidia-nvtx-cu12==12.8.90",
   "pillow==12.3.0",
   "scipy==1.17.1",
-  "setuptools==78.1.0",
+  "setuptools==84.1.0",
   "sympy==1.14.0",
   "triton==3.4.0",
   "typing-extensions==4.16.0",
